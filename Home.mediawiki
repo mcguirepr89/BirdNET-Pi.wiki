@@ -1,0 +1,86 @@
+{|
+|style="vertical-align:top;"|__TOC__
+|-
+|style="vertical-align:bottom;"|Welcome to the Wiki for BirdNET-Pi! I hope for this to be a resource for Raspberry Pi enthusiasts, bird enthusiasts, conservationists, tinkerers, amazing-back-yard-havers, citizen scientists, and anyone else curious about birds, AI/machine-learning, Linux, Single-board computing, the natural world, or the various cool ideas BirdNET inspires (''including this one'')! <small>For legal purposes, please see [[LICENSE|for whom this project is not meant]]. Sorry!</small>
+
+If you are not already a Linux user (or don't even know what Linux is!), you may want to just glance over this page, especially [[#What is BirdNET-Pi?]], [[#Features]], and [[#Examples]], and then head over to the '''[[Birder's Guide to BirdNET-Pi]]''' to get started. Don't be off-put by any jargon, it is only here for my fellow nerds and is not necessary to understand to have a BirdNET-Pi.
+|}
+
+== What is BirdNET-Pi? ==
+One-liner: BirdNET-Pi is a small computer that hangs out in your backyard and listens to the birds.
+;BirdNET
+:To quote [https://birdnet.cornell.edu BirdNET], <q>BirdNET is a research platform that aims at recognizing birds by sound at scale. . . . BirdNET is a citizen science platform as well as an analysis software for extremely large collections of audio. BirdNET aims to provide innovative tools for conservationists, biologists, and birders alike.</q> Definitely [https://birdnet.cornell.edu checkout the project].
+
+;BirdNET-Pi
+:BirdNET-Pi aims to integrate BirdNET analysis, field data collection (audio recording), birdsong audio selection extraction (picking out the goodies), and web-service of the data (showing off the goodies) into one easy-to-install, easy-to-configure Linux-based system. The BirdNET-Pi can exist on one single host or can be distributed among multiple hosts. With this Wiki, you don't have to know much about computers or Linux, just follow along with the '''[[Birder's Guide to BirdNET-Pi]]''' to get started. For the Linux users out there, checkout the [https://github.com/mcguirepr89/BirdNET-Pi GitHub page] for more information, but the [[#Quick Install]] section below ought to suffice.
+
+== Features ==
+BirdNET-Pi can be configured with the following optional services:
+* An extraction service that extracts the audio selections identified by BirdNET by date and species
+* A 24/7 recording script that can be easily configured to use any available sound card
+* A Caddy webserver that serves the extracted files and live audio stream via a configurable URL
+* A species list updating and notification script supporting mobile notifications via Pushed.co
+* NoMachine remote desktop software (for personal use only)
+
+
+'''--See [[Configuration]] for more information about how BirdNET-Pi can be configured.
+
+[[#top|go to the top]]
+
+== Quick Install ==
+=== Prerequisites ===
+:* An updated RaspiOS for AArch64 that has locale, WiFi, time-zone, and pi user password set. A guide is available [https://birdnetwiki.pmcgui.xyz/wiki/Birder%27s_Guide_to_BirdNET-Pi#Install_the_base_operating_system_.28OS.29 here]. 64GB SD card for best performance.
+:* A USB microphone (dsnoop capable to enable live audio stream).
+:* You will need to have at least 4GB of swapping available for things to work. All options below set this up for you.
+
+=== '''Option 1 -- Install All Services (Recommended) ===
+# In the terminal run <code>curl -s <nowiki>https://raw.githubusercontent.com/mcguirepr89/BirdNET-Pi/main/Birders_Guide_Installer.sh</nowiki> | bash</code>
+
+=== '''Option 2 -- Pre-fill birdnet.conf''' ===
+# In the terminal run: <code>git clone <nowiki>https://github.com/mcguirepr89/BirdNET-Pi.git</nowiki> ~/BirdNET-Pi</code>
+# Copy the included ''birdnet.conf-defaults'' template to create and configure the BirdNET-Pi to your needs before running the installer. Issue <code>cp ~/BirdNET-Pi/birdnet.conf-defaults ~/BirdNET-Pi/birdnet.conf</code>. Edit the new ''birdnet.conf'' file to suit your needs and save it. If you choose this method, the installation will be (nearly) non-interactive.
+# Enable the zRAM kernel module: <code>~/BirdNET-Pi/scripts/install_zram_service.sh && sudo reboot</code>
+# After the reboot, run <code>~/BirdNET-Pi/scripts/install_birdnet.sh</code>
+
+== Access your new BirdNET-Pi ==
+If you configure BirdNET-Pi with the Caddy server, you can view and listen to your extractions from any web browser/device that uses the same WiFi network as the BirdNET-Pi.
+
+*Go to http://birdnetpi.local to listen to your original data, your extracted data, and the live audio stream.
+:* The "User Name" to access the live audio stream is "birdnet", while the password is whatever you set as the CADDY_PWD in the /etc/birdnet/birdnet.conf file. (during installation). You will also use those credentials to access the "Processed" directory.
+
+== Examples ==
+My personal instance of the BirdNET-Pi is available to peruse: 
+;'''https://birdsounds.pmcgui.xyz'''
+:This page should give you an idea of what to expect for your "Caddy-served extractions." These extractions take place automatically every ten minutes. Every 5 minutes, the system checks to see if any of the new extractions are from a species that the system has not yet identified. If it does detect a new species, an optional phone notification can be sent.
+
+I have also made realtime logging available for the core services:
+;'''https://birdlog.pmcgui.xyz'''
+:This shows the output of <code>journalctl -fu birdnet_analysis.service</code>
+;'''https://extraction.pmcgui.xyz'''
+:This shows the output of <code>journalctl -fu extraction.service</code>
+
+There is also a small stats page that can be seen here:
+;'''https://birdstats.pmcgui.xyz'''
+''Please note that I use my system for lots of tinkering and occasionally break it on purpose, or rebuild it from scratch for testing. If any of these example pages seem strange, that may be why. Also, there is a ridiculous amount of demolition going on near my BirdNET-Pi right now which has created some false-positives for the more guttural species (e.g., Mourning Dove, Common Grackle, Great Horned Owl).''
+
+[[#top|go to the top]]
+
+== Uninstall ==
+To remove BirdNET-Pi, run the included '''''uninstall.sh''''' script as the ${BIRDNET_USER}.
+:Issue <code>/usr/local/bin/uninstall.sh && cd ~ && rm -drf BirdNET-Pi</code>
+
+[[#top|go to the top]]
+
+== TODO, Notes, and Coming Soon ==
+=== TODO === 
+:I ought to add the steps to setup a Pushed.co application for the mobile notifications feature. Here is a link for now: [https://pushed.co/quick-start-guide Pushed.co getting started].
+
+=== Notes ===
+:This runs more smoothly when overclocked. Place this in your <code>/boot/config.txt</code> file:
+<pre>
+over_voltage=6
+arm_freq=1750</pre>
+:<nowiki>***</nowiki> You will ''need'' to be sure your Raspberry Pi has a fan if you do this as overclocking will get things too hot without one.
+
+=== Coming Soon ===
+# Not sure!
