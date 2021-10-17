@@ -64,22 +64,22 @@ You can find the latest image [https://birdnetwiki.pmcgui.xyz/wiki/Birder%27s_Gu
 
 === Download and flash OS image to SD card ===
 
-Right-click and open '''[[Step-By-Step_OS_Installation|this step-by-step screenshot guide]]''' in a new tab for help with the steps below. ''This is currently a macOS guide <u>only</u>, as I don't have access to a Windows machine!''
+Right-click and open '''[https://birdnetwiki.pmcgui.xyz/wiki/Step-By-Step_OS_Installation Step-By-Step OS Installation Guide]''' in a new tab for help with the steps below. ''This is currently a macOS guide <u>only</u>, as I don't have access to a Windows machine!''
 
 #'''Download the RaspiOS operating system image to your computer'''
-#: (See #1 from [[Step-By-Step OS Installation#Download the RaspiOS operating system image to your computer|the step-by-step guide]] for screenshots of this section.)
+#: (See #1 from [https://birdnetwiki.pmcgui.xyz/wiki/Step-By-Step_OS_Installation#Download_the_RaspiOS_operating_system_image_to_your_computer the step-by-step guide] for screenshots of this section.)
 #:Right-click the download link below and select "Save link as . . ." or "Download Linked File" to start the download.
 #:'''RaspiOS-Full-arm64''' [http://downloads.raspberrypi.org/raspios_arm64/images/raspios_arm64-2021-05-28/2021-05-07-raspios-buster-arm64.zip Download Latest Version] -- '''May 07, 2021'''
 #'''Download Etcher for your computer's operating system from [https://www.balena.io/etcher/ the Etcher downloads page] or use one of the links below:'''
-#: (See #2 from [[Step-By-Step OS Installation#Download Etcher for your computer's operating system|the step-by-step guide]] for screenshots of this section.)
+#: (See #2 from [https://birdnetwiki.pmcgui.xyz/wiki/Step-By-Step_OS_Installation#Download_Etcher_for_your_computer.27s_operating_system the step-by-step guide] for screenshots of this section.)
 #: Choose the download option below that corresponds to your computer's operating system.
 ##[https://github.com/balena-io/etcher/releases/download/v1.5.121/balenaEtcher-Setup-1.5.121.exe?d_id=252e2866-aaab-40e7-b566-2b3844db1409R Windows Installer]
 ##[https://github.com/balena-io/etcher/releases/download/v1.5.121/balenaEtcher-1.5.121.dmg?d_id=252e2866-aaab-40e7-b566-2b3844db1409R macOS Download]
 #<li value="3">'''Put the new image on the SD card'''</li>
-#: (See #3 from [[Step-By-Step OS Installation#Put the new image on the SD card|the step-by-step guide]] for screenshots of this section.)
+#: (See #3 from [https://birdnetwiki.pmcgui.xyz/wiki/Step-By-Step_OS_Installation#Put_the_new_image_on_the_SD_card the step-by-step guide] for screenshots of this section.)
 
 == Configure and update new system ==
-Follow the '''[[Step-By-Step Configuration|step-by-step screenshot instructions]]''' to configure (set timezone, connect to WiFi, set passwords, perform updates) the Raspberry Pi to prepare it to run BirdNET-Pi.
+Follow the '''[https://birdnetwiki.pmcgui.xyz/wiki/Step-By-Step_Configuration Step-By-Step Configuration Guide]''' to configure (set timezone, connect to WiFi, set passwords, perform updates) the Raspberry Pi to prepare it to run BirdNET-Pi.
 
 == Install BirdNET-Pi ==
 Use the '''[[Step-By-Step BirdNET-Pi Installation|step-by-step guide]]''' to install BirdNET-Pi. Its steps are outlined below.
