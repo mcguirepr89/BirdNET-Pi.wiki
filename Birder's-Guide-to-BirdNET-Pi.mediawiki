@@ -4,7 +4,7 @@
 |Welcome, fellow bird-lover! If you don't know anything about computers and would like to have a BirdNET-Pi of your own (or are just curious to see a full start-to-finish setup guide), then you have come to the right place! 
 |}
 == About BirdNET-Pi ==
-You may be wondering,"[[https://github.com/mcguirepr89/BirdNET-Pi/wiki#What_is_BirdNETPi|What is BirdNET-Pi?]]" or, "[https://birdnet.cornell.edu/ Who cares?!?]" Well, one answer is that BirdNET-Pi is my contribution to the BirdNET project. 
+You may be wondering,"[[https://github.com/mcguirepr89/BirdNET-Pi/wiki#What_is_BirdNETPi What is BirdNET-Pi?]]" or, "[https://birdnet.cornell.edu/ Who cares?!?]" Well, one answer is that BirdNET-Pi is my contribution to the BirdNET project. 
 
 Computers can be, let's say, ''tricky'', but this Wiki is here to show us how the newest, (quite affordable) little computers available these days are sometimes pretty great. In our case, we will be using the [[wikipedia:Raspberry Pi 4B|Raspberry Pi 4B]].
 
