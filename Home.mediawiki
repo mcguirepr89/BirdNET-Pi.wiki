@@ -34,10 +34,10 @@ Definitely [https://birdnet.cornell.edu checkout the project].
 :* A USB microphone (dsnoop capable to enable live audio stream).
 :* You will need to have at least 4GB of swapping available for things to work. All options below set this up for you.
 
-=== '''Option 1 -- Install All Services (Recommended) ===
+=== '''Option 1 -- Install All Services (Recommended)''' ===
 # In the terminal run <code>curl -s <nowiki>https://raw.githubusercontent.com/mcguirepr89/BirdNET-Pi/main/Birders_Guide_Installer.sh</nowiki> | bash</code>
 
-=== '''Option 2 -- Pre-fill birdnet.conf''' ===
+=== Option 2 -- Pre-fill birdnet.conf ===
 # In the terminal run: <code>git clone <nowiki>https://github.com/mcguirepr89/BirdNET-Pi.git</nowiki> ~/BirdNET-Pi</code>
 # Copy the included ''birdnet.conf-defaults'' template to create and configure the BirdNET-Pi to your needs before running the installer. Issue <code>cp ~/BirdNET-Pi/birdnet.conf-defaults ~/BirdNET-Pi/birdnet.conf</code>. Edit the new ''birdnet.conf'' file to suit your needs and save it. If you choose this method, the installation will be (nearly) non-interactive.
 # Enable the zRAM kernel module: <code>~/BirdNET-Pi/scripts/install_zram_service.sh && sudo reboot</code>
