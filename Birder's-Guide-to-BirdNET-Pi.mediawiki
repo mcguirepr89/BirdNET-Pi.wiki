@@ -4,7 +4,7 @@
 |Welcome, fellow bird-lover! If you don't know anything about computers and would like to have a BirdNET-Pi of your own (or are just curious to see a full start-to-finish setup guide), then you have come to the right place! 
 |}
 == About BirdNET-Pi ==
-You may be wondering,"[[BirdNET-Pi Wiki#What is BirdNET-Pi?|What is BirdNET-Pi?]]" or, "[https://birdnet.cornell.edu/ Who cares?!?]" Well, one answer is that BirdNET-Pi is my contribution to the BirdNET project. 
+You may be wondering,"[[https://github.com/mcguirepr89/BirdNET-Pi/wiki#What_is_BirdNETPi|What is BirdNET-Pi?]]" or, "[https://birdnet.cornell.edu/ Who cares?!?]" Well, one answer is that BirdNET-Pi is my contribution to the BirdNET project. 
 
 Computers can be, let's say, ''tricky'', but this Wiki is here to show us how the newest, (quite affordable) little computers available these days are sometimes pretty great. In our case, we will be using the [[wikipedia:Raspberry Pi 4B|Raspberry Pi 4B]].
 
@@ -14,12 +14,12 @@ Also, BirdNET-Pi is still in development, which means sometimes it breaks and it
 
 == Bird's Eye View ==
 This is a just a lay of the land. Please don't be intimidated if any of these steps sound difficult or too technical. I will be going through everything in detail with lots of photos and screen shots and copy-and-pasting. I just wanted to provide a macroscopic look at how the project will come together.
-#[[#Gathering Materials]]
-#[[#Install the base operating system (OS)]]
-#:'''Part 1:''' [[#Download and flash OS image to SD card]] --  '''''[[Step-By-Step OS Installation|step-by-step guide with screenshots]]'''''
-#:'''Part 2:''' [[#Configure and update new system]] --  '''''[[Step-By-Step Configuration|step-by-step guide with screenshots]]'''''
-#[[#Install BirdNET-Pi]]
-#[[#Access your new BirdNET-Pi]]
+#[[https://github.com/mcguirepr89/BirdNET-Pi/wiki/Birder%27s-Guide-to-BirdNET-Pi#Gathering_Materials]]
+#[[https://github.com/mcguirepr89/BirdNET-Pi/wiki/Birder%27s-Guide-to-BirdNET-Pi#Install_the_base_operating_system_OS]]
+#:'''Part 1:''' [[https://github.com/mcguirepr89/BirdNET-Pi/wiki/Birder%27s-Guide-to-BirdNET-Pi#Download_and_flash_OS_image_to_SD_card]] --  '''''[[Step-By-Step OS Installation|step-by-step guide with screenshots]]'''''
+#:'''Part 2:''' [[https://github.com/mcguirepr89/BirdNET-Pi/wiki/Birder%27s-Guide-to-BirdNET-Pi#Configure_and_update_new_system]] --  '''''[[Step-By-Step Configuration|step-by-step guide with screenshots]]'''''
+#[[https://github.com/mcguirepr89/BirdNET-Pi/wiki/Birder%27s-Guide-to-BirdNET-Pi#Install_BirdNETPi]]
+#[[https://github.com/mcguirepr89/BirdNET-Pi/wiki/Birder%27s-Guide-to-BirdNET-Pi#Access_your_new_BirdNETPi]]
 
 == Gathering Materials ==
 Here is a list of the items that are needed to setup the BirdNET-Pi. There are also links to where you can buy these items. (For what it is worth, I definitely haven't received any type of compensation nor incentives to link to any particular merchant, I'm just pointing you to where I know these things can be found.)
