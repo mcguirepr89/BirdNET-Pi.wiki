@@ -16,8 +16,8 @@ Also, BirdNET-Pi is still in development, which means sometimes it breaks and it
 This is a just a lay of the land. Please don't be intimidated if any of these steps sound difficult or too technical. I will be going through everything in detail with lots of photos and screen shots and copy-and-pasting. I just wanted to provide a macroscopic look at how the project will come together.
 #[https://github.com/mcguirepr89/BirdNET-Pi/wiki/Birder%27s-Guide-to-BirdNET-Pi#Gathering_Materials Gathering Materials]
 #[https://github.com/mcguirepr89/BirdNET-Pi/wiki/Birder%27s-Guide-to-BirdNET-Pi#Install_the_base_operating_system_OS Install the base operating system]
-#:'''Part 1:''' [https://github.com/mcguirepr89/BirdNET-Pi/wiki/Birder%27s-Guide-to-BirdNET-Pi#Download_and_flash_OS_image_to_SD_card Download and flash OS image to SD card] --  '''''[[Step-By-Step OS Installation|step-by-step guide with screenshots]]'''''
-#:'''Part 2:''' [https://github.com/mcguirepr89/BirdNET-Pi/wiki/Birder%27s-Guide-to-BirdNET-Pi#Configure_and_update_new_system Configure and update the new system] --  '''''[[Step-By-Step Configuration|step-by-step guide with screenshots]]'''''
+#:'''Part 1:''' [https://github.com/mcguirepr89/BirdNET-Pi/wiki/Birder%27s-Guide-to-BirdNET-Pi#Download_and_flash_OS_image_to_SD_card Download and flash OS image to SD card] --  '''''[https://birdnetwiki.pmcgui.xyz/wiki/Step-By-Step_OS_Installation step-by-step guide with screenshots]'''''
+#:'''Part 2:''' [https://github.com/mcguirepr89/BirdNET-Pi/wiki/Birder%27s-Guide-to-BirdNET-Pi#Configure_and_update_new_system Configure and update the new system] --  '''''[https://birdnetwiki.pmcgui.xyz/wiki/Step-By-Step_Configuration step-by-step guide with screenshots]]'''''
 #[https://github.com/mcguirepr89/BirdNET-Pi/wiki/Birder%27s-Guide-to-BirdNET-Pi#Install_BirdNETPi Install BirdNET-Pi]
 #[https://github.com/mcguirepr89/BirdNET-Pi/wiki/Birder%27s-Guide-to-BirdNET-Pi#Access_your_new_BirdNETPi Access your new BirdNET-Pi]
 
@@ -47,10 +47,10 @@ Here is a list of the items that are needed to setup the BirdNET-Pi. There are a
 !style="text-align:center;width:20%;"|Purchase Links
 !style="text-align:center;width:80%;"|Description
 |-
-|style="text-align:center;"|[https://www.microcenter.com/product/611944/canakit-raspberry-pi-4-4gb-starter-pro-kit '''Raspberry Pi 4B ''Pro'' Kit''']<br>(this comes with a 32GB SD card. I recommend 64GB, but 32GB also work.)</br>
+|style="text-align:center;"| [https://www.microcenter.com/product/611944/canakit-raspberry-pi-4-4gb-starter-pro-kit Raspberry Pi 4B Pro Kit]<br>(this comes with a 32GB SD card. I recommend 64GB, but 32GB also work.)</br>
 |style="text-align:left;"|''Almost'' a one-stop-shop. This kit will get you most of what you need (that you almost definitely don't have lying around).
 Kit includes: 
-:<q>Raspberry Pi 4B, 32GB MicroSD Card, Micro HDMI to HDMI Cable, USB-C Power Supply, USB Card Reader, CanaKit PiSwitch, Premium Black Case, Heat Sinks, Manual</q>
+::Raspberry Pi 4B, 32GB MicroSD Card, Micro HDMI to HDMI Cable, USB-C Power Supply, USB Card Reader, CanaKit PiSwitch, Premium Black Case, Heat Sinks, Manual
 |-
 |}
 More Purchase Links COMING SOON!
