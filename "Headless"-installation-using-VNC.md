@@ -1,5 +1,13 @@
-![Open the Raspberry Pi Imager](https://birdnetwiki.pmcgui.xyz/images/5/55/Imager1.png)
-![](https://birdnetwiki.pmcgui.xyz/images/f/f0/Imager2.png)
+<p align="center">
+Open the Raspberry Pi Imager<br>
+  <img src="https://birdnetwiki.pmcgui.xyz/images/5/55/Imager1.png">
+</p>
+<p align="center">
+Scroll down to Use Custom to select the RaspiOS-ARM64 image<br>
+  <img src="https://birdnetwiki.pmcgui.xyz/images/f/f0/Imager2.png">
+</p>
+
+![]()
 ![](https://birdnetwiki.pmcgui.xyz/images/thumb/0/04/Imager3.png/800px-Imager3.png)
 ![](https://birdnetwiki.pmcgui.xyz/images/thumb/9/9e/Imager4.png/800px-Imager4.png)
 ![](https://birdnetwiki.pmcgui.xyz/images/a/a2/Imager6.png)
