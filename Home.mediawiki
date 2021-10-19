@@ -51,11 +51,11 @@ If you configure BirdNET-Pi with the Caddy server, you can view and listen to yo
 
 == Examples ==
 My personal instance of the BirdNET-Pi is available to peruse: 
-;'''https://birdsounds.pmcgui.xyz'''
+;'''https://birdnetpi.pmcgui.xyz'''
 :This page should give you an idea of what to expect for your "Caddy-served extractions." These extractions take place automatically every ten minutes. Every 5 minutes, the system checks to see if any of the new extractions are from a species that the system has not yet identified. If it does detect a new species, an optional phone notification can be sent.
 
 I have also made realtime logging available for the core services:
-;'''https://birdlog.pmcgui.xyz'''
+;'''https://birdnetlog.pmcgui.xyz'''
 :This shows the output of <code>journalctl -fu birdnet_analysis.service</code>
 ;'''https://extraction.pmcgui.xyz'''
 :This shows the output of <code>journalctl -fu extraction.service</code>
