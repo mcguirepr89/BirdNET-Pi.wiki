@@ -49,7 +49,7 @@
    ![](https://birdnetwiki.pmcgui.xyz/images/a/a3/Terminal3.png)
 
 1. Using VNC client software<br> -- RealVNC Viewer highly recommended [(Find your download here)](https://www.realvnc.com/en/connect/download/viewer/) --<br>
-   connect to the host "raspberrypi.local" or, if that does not work, use the IP address that worked for SSH connection in step #10.
+   connect to the host "raspberrypi.local" or, if that does not work, use the IP address that worked for SSH connection in step #10.<br>
    ![](https://birdnetwiki.pmcgui.xyz/images/thumb/5/59/Realvnc1.png/797px-Realvnc1.png)
 1. Enter the same credentials you set in step #5 and used in step #10<br>
    ![](https://birdnetwiki.pmcgui.xyz/images/5/55/Realvnc2.png)
