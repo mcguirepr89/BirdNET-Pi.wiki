@@ -22,7 +22,7 @@
 1. Continue<br>
    ![](https://birdnetwiki.pmcgui.xyz/images/9/9f/Imager10.png)
 
-1. Next, you will need a terminal emulator to connect to the Raspberry Pi via SSH using the password set in step #5.<br>
+1. Next, you will need a terminal emulator with SSH support to connect to the Raspberry Pi via SSH using the password set in step #5.<br>
    MacOS and Linux users already have built-in terminals, but Windows users will need to install a terminal emulator.<br> 
    PuTTY is the most highly recommended and well documented for Windows.<br>
    [(Download here)](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html)<br>
