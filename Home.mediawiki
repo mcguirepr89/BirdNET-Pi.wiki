@@ -52,16 +52,7 @@ If you configure BirdNET-Pi with the Caddy server, you can view and listen to yo
 == Examples ==
 My personal instance of the BirdNET-Pi is available to peruse: 
 ;'''https://birdnetpi.pmcgui.xyz'''
-:This page should give you an idea of what to expect for your "Caddy-served extractions." These extractions take place automatically every ten minutes. Every 5 minutes, the system checks to see if any of the new extractions are from a species that the system has not yet identified. If it does detect a new species, an optional phone notification can be sent.
 
-I have also made realtime logging available for the core services:
-;'''https://birdnetlog.pmcgui.xyz'''
-:This shows the output of <code>journalctl -fu birdnet_analysis.service</code>
-;'''https://extraction.pmcgui.xyz'''
-:This shows the output of <code>journalctl -fu extraction.service</code>
-
-There is also a small stats page that can be seen here:
-;'''https://birdstats.pmcgui.xyz'''
 ''Please note that I use my system for lots of tinkering and occasionally break it on purpose, or rebuild it from scratch for testing. If any of these example pages seem strange, that may be why. Also, there is a ridiculous amount of demolition going on near my BirdNET-Pi right now which has created some false-positives for the more guttural species (e.g., Mourning Dove, Common Grackle, Great Horned Owl).''
 
 == Uninstall ==
