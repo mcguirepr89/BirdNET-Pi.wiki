@@ -53,6 +53,9 @@ If you configure BirdNET-Pi with the Caddy server, you can view and listen to yo
 My personal instance of the BirdNET-Pi is available to peruse: 
 ;'''https://birdnetpi.pmcgui.xyz'''
 
+And @CaiusX's installation
+;'''https://birds.naturestation.net'''
+
 ''Please note that I use my system for lots of tinkering and occasionally break it on purpose, or rebuild it from scratch for testing. If any of these example pages seem strange, that may be why. Also, there is a ridiculous amount of demolition going on near my BirdNET-Pi right now which has created some false-positives for the more guttural species (e.g., Mourning Dove, Common Grackle, Great Horned Owl).''
 
 == Uninstall ==
