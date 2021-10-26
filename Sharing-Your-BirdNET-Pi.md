@@ -1,10 +1,9 @@
-# Not complete, but might be helpful
-
 Anyone interested in sharing their BirdNET-Pi installation with friends, colleagues, and the whole rest of the world can use this as a reference for setting up their own previously-purchased custom domain name OR a new, totally free _host_name from [NoIP.com](https://noip.com) to do just that!
 
 This guide has two sections: one for if you have a static public IP address, and one for the rest of us (you have a dynamic public IP address). Read the bullets below and then use the section that applies to you.
 
-### A few things you will need to know in order to be successful: 
+A few things you will need to know in order to be successful: 
+-
 - Your public IP address, and whether it is static (always stays the same) or dynamic (it does not stay the same)
   - If you are unsure whether your public IP address is static or dynamic, it is probably dynamic. You usually have to request (and pay extra for) a static IP address from your ISP.
   - To find out the BirdNET-Pi's public IP address at any given time, issue `curl -4 ifconfig.co` from the BirdNET-Pi's terminal or SSH connection.
