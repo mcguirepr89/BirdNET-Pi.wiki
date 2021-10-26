@@ -1,6 +1,6 @@
-Anyone interested in sharing their BirdNET-Pi installation with friends, colleagues, and the whole rest of the world can use this as a reference for setting up their own previously-purchased custom domain name OR a new, totally free _host_name from [NoIP.com](https://noip.com) to do just that!
+Anyone interested in sharing their BirdNET-Pi installation with friends, colleagues, and the whole rest of the world can use this as a reference for setting up their own previously-purchased custom domain name OR a new, totally free <em>host</em>name from [NoIP.com](https://noip.com) to do just that!
 
-This guide has two sections: one for if you have a static public IP address, and one for the rest of us (you have a dynamic public IP address). Read the bullets below and then use the section that applies to you.
+This guide has two sections: one for if you have a static public IP address, and one for the rest of us (i.e., you have a dynamic public IP address).
 
 A few things you will need to know in order to be successful: 
 -
@@ -64,3 +64,5 @@ when IP changes  || birdnetpi.ddns.net              | ISP or LTE carrier
 1. When the ISP/LTE Carrier issues a new public IP address to the Modem/Router, 
 1. the DUC running on the BirdNET-Pi sends an update to the DDNS that it has a new IP address. 
 1. Then the DDNS updates its A record so that requests to "http://birdnetpi.ddns.net" resolve to the newly updated IP address.
+
+Screenshot setup guide to come . . .
