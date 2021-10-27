@@ -75,7 +75,7 @@ Right-click and open '''[https://birdnetwiki.pmcgui.xyz/wiki/Step-By-Step_OS_Ins
 #: Choose the download option below that corresponds to your computer's operating system.
 ##[https://github.com/balena-io/etcher/releases/download/v1.5.121/balenaEtcher-Setup-1.5.121.exe?d_id=252e2866-aaab-40e7-b566-2b3844db1409R Windows Installer]
 ##[https://github.com/balena-io/etcher/releases/download/v1.5.121/balenaEtcher-1.5.121.dmg?d_id=252e2866-aaab-40e7-b566-2b3844db1409R macOS Download]
-#<li value="3">'''Put the new image on the SD card'''</li>
+# '''Put the new image on the SD card'''</li>
 #: (See #3 from [https://birdnetwiki.pmcgui.xyz/wiki/Step-By-Step_OS_Installation#Put_the_new_image_on_the_SD_card the step-by-step guide] for screenshots of this section.)
 
 == Configure and update new system ==
