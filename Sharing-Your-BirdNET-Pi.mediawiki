@@ -3,7 +3,7 @@ Anyone interested in sharing their BirdNET-Pi installation with friends, colleag
 
 This guide has two sections: one for if you have a static public IP address, and one for the rest of us (i.e., you have a dynamic public IP address).
 
-== A few things you will need to know in order to be successful: ==
+== What You Should Know First ==
 
 * How to create a DHCP reservation for BirdNET-Pi and how to forward ports on your router
 * Your public IP address, and whether it is static (always stays the same) or dynamic (it does not stay the same)
@@ -60,9 +60,9 @@ If you have a static IP address, this will be easy for you. There are basically 
 * After editing ''birdnet.conf'', go to http://birdnetpi.local/scripts and click "Update BirdNET-Pi" and confirm the update.
 * After a few minutes, go to your domain to see it work! (Some ISPs/Routers/Modems don't handle internal request well and may redirect you to another page or just ignore the request altogether. Don't worry, though, this isn't what others will see. Use your phone's LTE connection to test.)
 ==== I Do Not Own A Domain ====
-See [[Sharing Your BirdNET-Pi#I Do No Own Domain]] below.
+See [[Sharing Your BirdNET-Pi#I have a dynamic IP address and do not own a domain]] below.
 ----
-=== The Dynamic IP Dilemma ===
+=== Dynamic IP ===
 If your Internet Service Provider or LTE Carrier issues your network a ''dynamic'' public IP address, hosting public web services becomes very difficult to manage. What is available one day is suddenly not reachable the next and you would have to reconfigure all of your DNS records each time to fix things again.
 
 The most elegant solution to that problem that I have discovered so far is [https://noip.com NoIP.com], which uses a small piece of client software to update the DNS records anytime the ISP issues the BirdNET-Pi's network a new public IP address.
