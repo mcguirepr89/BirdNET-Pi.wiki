@@ -15,13 +15,13 @@ This guide has two sections: one for if you have a static public IP address, and
 === Two Things Everyone Will Need To Do ===
 
 In your home router settings, there are two settings/configuration options we need to utilize: DHCP reservations, and Port Forwarding/Redirection. <br>'''Note''':If you are able to track down the page for port forwarding but not for setting up DHCP reservations, don't worry. If you have the ability to utilize port forwarding, but cannot configure DHCP reservations, it means the router is doing it for you in the background.
-===== Create DHCP Reservation =====
+==== Create DHCP Reservation ====
 DHCP is the protocol that allows all of the hosts on the network to defer to one source on the network (the router) for configuration. It handles things like issuing newly connected devices available IP addresses,configures the DNS/gateway and subnet masking for the host, and identifies special servers/resources on the network, like printers, network attached storage, or network booting (tftp) file servers.
 
 We need to tell DHCP that BirdNET-Pi wants to permanently reserve an IP address so that no other devices on the network will ever be issued that IP address. This will allow the network to reliably count on the birdnetpi (hostname) to always resolve to the same IP address, and that that IP address will always point to the BirdNET-Pi (device).
 
 Consult your router's manual for how to set a DHCP reservation. It doesn't matter what IP address is reserved, so long as a reservation exists. (If you are absolutely sure that your router does not support DHCP reservations, you can configure the BirdNET-Pi to use a static IP address. I will not document those steps here.)
-===== Configure Port Forwarding =====
+==== Configure Port Forwarding ====
 Port forwarding is the process of configuring the router to ''forward'' requests it receives on a specific port --ports 80 and 443 in our case-- to a specific host on the network --'birdnetpi' (hostname) in our case.
 ```
 +--------+ 
