@@ -60,7 +60,7 @@ If you have a static IP address, this will be easy for you. There are basically 
 * After editing ''birdnet.conf'', go to http://birdnetpi.local/scripts and click "Update BirdNET-Pi" and confirm the update.
 * After a few minutes, go to your domain to see it work! (Some ISPs/Routers/Modems don't handle internal request well and may redirect you to another page or just ignore the request altogether. Don't worry, though, this isn't what others will see. Use your phone's LTE connection to test.)
 ==== I Do Not Have A Domain ====
-See [[Sharing Your BirdNET-Pi#I Do Not Have A Domain-2|the section]] below.
+See [[Sharing-Your-BirdNET-Pi#I_Do_Not_Have_A_Domain-2|the section]] below.
 ----
 === Dynamic IP ===
 If your Internet Service Provider or LTE Carrier issues your network a ''dynamic'' public IP address, hosting public web services becomes very difficult to manage. What is available one day is suddenly not reachable the next and you would have to reconfigure all of your DNS records each time to fix things again.
