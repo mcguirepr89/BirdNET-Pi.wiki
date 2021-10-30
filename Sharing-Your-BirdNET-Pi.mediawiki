@@ -124,7 +124,7 @@ when IP changes  || birdnetpi.ddns.net              | ISP or LTE carrier
 * After editing ''birdnet.conf'', go to http://birdnetpi.local/scripts and click ''Update BirdNET-Pi'' and confirm the update.
 * After a few minutes, go to your domain to see it work! (Some ISPs/Routers/Modems don't handle internal request well and may redirect you to another page or just ignore the request altogether. Don't worry, though, this isn't what others will see. Use your phone's LTE connection to test.)
 
-==== Install the NoIP DUC ====
+===== Install the NoIP DUC =====
 * Run BirdNET-Pi's included DUC installation script, <code>sudo ${HOME}/BirdNET-Pi/scripts/install_duc.sh</code>.
 * When prompted, enter the email address and password that you use as login credentials for noip.com.
 * Set the update interval to 2 (minutes)
@@ -148,7 +148,7 @@ when IP changes  || birdnetpi.ddns.net              | ISP or LTE carrier
 * After editing ''birdnet.conf'', go to http://birdnetpi.local/scripts and click ''Update BirdNET-Pi'' and confirm the update.
 * After a few minutes, go to your domain to see it work! (Some ISPs/Routers/Modems don't handle internal request well and may redirect you to another page or just ignore the request altogether. Don't worry, though, this isn't what others will see. Use your phone's LTE connection to test.)
 
-==== Install the NoIP DUC ====
+===== Install the NoIP DUC =====
 * Run BirdNET-Pi's included DUC installation script, <code>sudo ${HOME}/BirdNET-Pi/scripts/install_duc.sh</code>.
 * When prompted, enter the email address and password that you use as login credentials for noip.com.
 * Set the update interval to 2 (minutes)
