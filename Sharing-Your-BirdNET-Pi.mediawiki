@@ -137,7 +137,7 @@ when IP changes  || birdnetpi.ddns.net              | ISP or LTE carrier
 * Go to https://noip.com and sign up for a free account. Go through all of the registration procedures, that is to say, confirm the account through the email account confirmation link.
 * Directly from [https://my.noip.com NoIP.com's] ''Dashboard'', use the ''Quick Add'' box to create 3 new ''Hostnames''. Select any ''Domain'' from the list and leave the ''Record Type'' to ''A'' for each. Name them something related to their function, as one will act as the main web page, one as the BirdNET-Lite log viewing page, and one as the Audio Extraction log viewing page.
 * Using the navigation panel on the left side of the NoIP web page, select ''Dynamic DNS''--->''No-IP Hostnames''. Ensure the ''IP/Target'' value for the ''Hostnames'' points to your current public IP address. (See [[Sharing Your BirdNET-Pi#What You Should Know First| the second sub-bullet from 'What You Should Know First']] if you don't know this value.)
-* Using the same navigation panel as above, select ''Dynamic DNS''--->''Groups'''. Click ''Add Group'', name the group "birdnetpi," and click the text box under ''Grouped Hostnames''. Add all 3 hostnames to this group and save.
+* Using the same navigation panel as above, select ''Dynamic DNS''--->''Groups''. Click ''Add Group'', name the group "birdnetpi," and click the text box under ''Grouped Hostnames''. Add all 3 hostnames to this group and save.
 
 ===== Verify the records =====
 * [https://dnschecker.org/all-dns-records-of-domain.php Use a DNS lookup tool] to be sure that all 3 ''CNAME'' records exist '''BEFORE''' you move onto the next steps.
