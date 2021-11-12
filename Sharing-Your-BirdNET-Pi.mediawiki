@@ -126,7 +126,7 @@ when IP changes  || birdnetpi.ddns.net              | ISP or LTE carrier
 ===== Install the NoIP DUC =====
 * Run BirdNET-Pi's included DUC installation script, <code>sudo ${HOME}/BirdNET-Pi/scripts/install_noip2.sh</code>.
 * When prompted, enter the email address and password that you use as login credentials for noip.com.
-* Set the update interval to  (minutes)
+* Set the update interval to 5 (minutes)
 * Answer "no" when asked if any scripts should be run when a new IP is detected.
 * This script runs in the background and will update the NoIP.com hostname ''A'' records any time a change is detected in BirdNET-Pi's public IP address, which will ensure that all requests to your domain resolve to the BirdNET-Pi's current public IP address.
 
