@@ -47,8 +47,8 @@ So in a default installation, everthing is local only, so I just refer visitors 
 
 Things are a bit different when you utilize the "Custom URLs" in `birdnet.conf` . . . .
 
-#### Customizing the BIRDNETPI_URL only
-`birdnet.conf` with a custom BIRDNETPI_URL so that BirdNET-Pi can be reached from its LAN IP address, "http://192.168.1.68"
+#### Customizing the `BIRDNETPI_URL` only
+`birdnet.conf` with a custom `BIRDNETPI_URL` so that BirdNET-Pi can be reached from its LAN IP address, "http://192.168.1.68"
 ```
 BIRDNETPI_URL=http://192.168.1.68
 EXTRACTIONLOG_URL=
@@ -85,7 +85,7 @@ Type:`A`---Domain:`https://birdnetpi.pmcgui.xyz`--->Address:`BirdNET-Pi's Public
 Type:`CNAME`---Domain:`https://birdnetlog.pmcgui.xyz`--->Cannonical Name:`birdnetpi.pmcgui.xyz`<br>
 Type:`CNAME`---Domain:`https://extractionlog.pmcgui.xyz`--->Cannonical Name:`birdnetpi.pmcgui.xyz`<br>
 
-`birdnet.conf` with a custom BIRDNETPI_URL so that BirdNET-Pi can be reached from a domain name, "https://birdnetpi.pmcgui.xyz," and custom EXTRACTIONLOG_URL and BIRDNETLOG_URLs so that the terminal web-servers can be reached at port 443 instead of ports 8080 and 8888:
+`birdnet.conf` with a custom `BIRDNETPI_URL` so that BirdNET-Pi can be reached from a domain name, "https://birdnetpi.pmcgui.xyz," and custom `EXTRACTIONLOG_URL` and `BIRDNETLOG_URL` so that the terminal web-servers can be reached at port 443 instead of ports 8080 and 8888:
 ```
 ...
 BIRDNETPI_URL=https://birdnetpi.pmcgui.xyz
