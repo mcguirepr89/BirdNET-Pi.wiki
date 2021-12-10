@@ -3,7 +3,7 @@ BirdNET-Pi has several configuration settings that can change how it operates. T
 
 ## BirdNET-Pi Settings
 ### Custom URLs
-The "Custom URL" section of `birdnet.conf` contains three variables for use. This will allow Caddy to handle all requests over HTTPS for you, including obtaining and updating SSL certificates (from LetsEncrypt). Otherwise, the Basic Auth username and password are sent in plain-text over HTTP.
+The "Custom URL" section of `birdnet.conf` contains three variables for use. This will allow Caddy to handle all requests over HTTPS for you, including obtaining and updating SSL certificates (from LetsEncrypt). Otherwise, the Basic Auth username and password are sent in plain-text over HTTP. These settings can also allow multiple BirdNET-Pis on the same LAN by setting the system to respond to its local IP.
 
 Using the `EXTRACTIONLOG_URL` and `BIRDNETLOG_URL` variables will add two additional site-blocks to `/etc/caddy/Caddyfile` that will reverse-proxy requests to those URLs back to the `gotty` web servers, allowing you to add SSL certificates for those small web-servers as well. It will also trigger parts of the installation/update scripts to fix those links in `homepage/menu.html` for you. This is explained in more detail below.
 
@@ -80,10 +80,10 @@ With `BIRDNETPI_URL=http://192.168.1.68`, the links that are found in `homepage/
 Since this installation is still local only, I still refer visitors directly to the `gotty` servers, which, unlike `caddy`, _will_ respond to any request to it's open ports.
 
 #### Customizing all of the URLs, i.e., a publicly accessible installation
-Domain Records:
-Type:`A`---Domain:`https://birdnetpi.pmcgui.xyz`--->Address:`BirdNET-Pi's Public IP Address`
-Type:`CNAME`---Domain:`https://birdnetlog.pmcgui.xyz`--->Cannonical Name:`birdnetpi.pmcgui.xyz`
-Type:`CNAME`---Domain:`https://extractionlog.pmcgui.xyz`--->Cannonical Name:`birdnetpi.pmcgui.xyz`
+**Domain Records:**<br>
+Type:`A`---Domain:`https://birdnetpi.pmcgui.xyz`--->Address:`BirdNET-Pi's Public IP Address`<br>
+Type:`CNAME`---Domain:`https://birdnetlog.pmcgui.xyz`--->Cannonical Name:`birdnetpi.pmcgui.xyz`<br>
+Type:`CNAME`---Domain:`https://extractionlog.pmcgui.xyz`--->Cannonical Name:`birdnetpi.pmcgui.xyz`<br>
 
 `birdnet.conf` with a custom BIRDNETPI_URL so that BirdNET-Pi can be reached from a domain name, "https://birdnetpi.pmcgui.xyz," and custom EXTRACTIONLOG_URL and BIRDNETLOG_URLs so that the terminal web-servers can be reached at port 443 instead of ports 8080 and 8888:
 ```
@@ -127,7 +127,7 @@ With `BIRDNETPI_URL=https://birdnetpi.pmcgui.xyz`, the links that are found in `
 
 Since this installation is public, you'll notice that two new site-blocks have been added which will handle reverse-proxying requests to the `gotty` webservers using the encrypted and already-opened port 443.
 
-Utilizing any `https` URL in any of the Custom URLs will trigger `caddy` to reach out to Certificate Authorities, run the appropriate domain challenges, receive/retrieve SSL Certificates for the domains you own, and will handle updating those certificates when they expire.
+Utilizing any `https` URL in any of the Custom URLs will trigger `caddy` to reach out to Certificate Authorities, run the appropriate domain challenges, receive/retrieve SSL Certificates for the domains you own, will handle updating those certificates when they expire, AND will force all traffic to the domain to use encryption on port 443, even if the request was originally for the un-encrypted port 80.
 
 ### `RECORDING_LENGTH`
 ### `EXTRACTION_LENGTH`
