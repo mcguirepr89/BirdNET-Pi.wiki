@@ -41,7 +41,7 @@ http://localhost http://birdnetpi.local  {
 ```
 With these defaults, the links that are found in `homepage/menu.html` for the "BirdNET-Lite Log" and "Extraction Log" are not altered, and therefore will simply be "http://birdnetpi.local:8080" and "http://birdnetpi.local:8888," respectively.
 
-Ports 8080 and 8888 are independent `gotty` webservers, small, TTY terminal-emulators built in _Go_. 
+Ports 8080 and 8888 access independent `gotty` webservers, small terminal-emulators built in _Go_. 
 
 So in a default installation, everthing is local only, so I just refer visitors directly to the `gotty` servers.
 
