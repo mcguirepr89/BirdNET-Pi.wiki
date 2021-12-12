@@ -1,3 +1,4 @@
+# a little outdated -- update coming soon?
 1. Open the Raspberry Pi Imager -- [(Get it for your OS here)](https://www.raspberrypi.com/software/)<br>
    ![](https://birdnetwiki.pmcgui.xyz/images/5/55/Imager1.png)
 1. Scoll to the bottom of "Choose OS" to "Use custom"<br>
@@ -78,19 +79,10 @@
    ![](https://birdnetwiki.pmcgui.xyz/images/thumb/5/56/Realvnc4.png/800px-Realvnc4.png)
 1. After the reboot, open a new terminal _on the Raspberry Pi_ and copy and paste the installation one-liner therein.<br>
 ```
-curl -s https://raw.githubusercontent.com/mcguirepr89/BirdNET-Pi/main/Birders_Guide_Installer.sh | bash
+curl -s https://raw.githubusercontent.com/mcguirepr89/BirdNET-Pi/main/newinstaller.sh | bash
 ```
-   ![](https://birdnetwiki.pmcgui.xyz/images/thumb/8/8c/Birdnetinstall1.png/800px-Birdnetinstall1.png)
-1. Let the installer run its course<br>
-   ![](https://birdnetwiki.pmcgui.xyz/images/thumb/b/b6/Birdnetinstall2.png/800px-Birdnetinstall2.png)
-   ![](https://birdnetwiki.pmcgui.xyz/images/thumb/0/08/Birdnetinstall4.png/800px-Birdnetinstall4.png)
-1. Fill out the configuration file when it opens.<br>
-   **Be sure to SAVE** and then close the Mousepad window (the text editor)<br>
-   ![](https://birdnetwiki.pmcgui.xyz/images/thumb/c/c8/Birdnetinstall5.png/800px-Birdnetinstall5.png)
-1. Allow the installation to finish<br>
-   ![](https://birdnetwiki.pmcgui.xyz/images/thumb/e/e4/Birdnetinstall6.png/800px-Birdnetinstall6.png)
-1. When BirdNET-Pi is finished installing, you can press "Enter" to close the installer.<br>
-   All services will begin automatically on the next boot.<br>
-   ![](https://birdnetwiki.pmcgui.xyz/images/thumb/1/14/Birdnetinstall7.png/800px-Birdnetinstall7.png)
-
-
+1. When that script is finished it will instruct you to run `/home/pi/BirdNET-Pi/scripts/birdnet-pi-config`
+1. Start with `Step 2`" and set the `Latitude`, `Longitude`, `Caddy Password`, `IceCast2 Password`, the `Database Password`, and for public installations or installations with more than one BirdNET-Pi on the network, `Set Custom URLs`. Then select `<Back>`
+1. Begin `Step 3` to `Install BirdNET-Pi`
+1. `<Finish>`
+1. Answer `<Yes>` to the reboot question.
