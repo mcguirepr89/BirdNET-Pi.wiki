@@ -12,7 +12,7 @@ One-liner: BirdNET-Pi is a small computer that hangs out in your backyard and li
 Definitely [https://birdnet.cornell.edu checkout the project].
 
 ;BirdNET-Pi
-:BirdNET-Pi aims to integrate BirdNET analysis, field data collection (audio recording), birdsong audio selection extraction (picking out the goodies), and web-service of the data (showing off the goodies) into one easy-to-install, easy-to-configure Linux-based system.
+:BirdNET-Pi aims to integrate BirdNET analysis, field data collection (audio recording), birdsong audio selection extraction (picking out the goodies), and web-service of the data (showing off the goodies) into one easy-to-install, easy-to-configure, easy-to-share Linux-based system.
 
 == Features ==
 * 24/7 recording and BirdNET-Lite analysis
