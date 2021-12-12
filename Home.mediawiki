@@ -33,7 +33,7 @@ Definitely [https://birdnet.cornell.edu checkout the project].
 :* A USB microphone
 
 === Option 1 -- Install All Services (Recommended) ===
-# In the terminal run <code>curl -s <nowiki>https://raw.githubusercontent.com/mcguirepr89/BirdNET-Pi/main/new_installer.sh</nowiki> | bash</code>
+# In the terminal run <code>curl -s <nowiki>https://raw.githubusercontent.com/mcguirepr89/BirdNET-Pi/main/newinstaller.sh</nowiki> | bash</code>
 
 === Option 2 -- Pre-fill birdnet.conf ===
 # In the terminal run: <code>git clone <nowiki>https://github.com/mcguirepr89/BirdNET-Pi.git</nowiki> ~/BirdNET-Pi</code>
