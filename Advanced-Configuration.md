@@ -133,6 +133,7 @@ Utilizing any `https` URL in any of the Custom URLs will trigger `caddy` to reac
 ## `EXTRACTION_LENGTH`
 ## `REC_CARD`
 ## `CHANNELS`
+## `crontabs`
 # BirdNET-Lite Settings
 ## `CONFIDENCE`
 ## `OVERLAP`
