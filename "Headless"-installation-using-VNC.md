@@ -81,7 +81,7 @@
 ```
 curl -s https://raw.githubusercontent.com/mcguirepr89/BirdNET-Pi/main/newinstaller.sh | bash
 ```
-1. Start with `Step 2`" and set the `Latitude`, `Longitude`, `Caddy Password`, `IceCast2 Password`, the `Database Password`, and for public installations or installations with more than one BirdNET-Pi on the network, `Set Custom URLs`. Then select `<Back>`
+1. Start with `Step 2` and set the `Latitude`, `Longitude`, `Caddy Password`, `IceCast2 Password`, the `Database Password`, and for public installations or installations with more than one BirdNET-Pi on the network, `Set Custom URLs`. Then select `<Back>`
 1. Begin `Step 3` to `Install BirdNET-Pi`
 1. `<Finish>`
 1. Answer `<Yes>` to the reboot question.
