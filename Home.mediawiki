@@ -53,7 +53,7 @@ My personal instance of the BirdNET-Pi is available to peruse:
 And @CaiusX's installation
 ;'''https://birds.naturestation.net'''
 
-''Please note that I use my system for lots of tinkering and occasionally break it on purpose, or rebuild it from scratch for testing. If any of these example pages seem strange, that may be why. Also, there is a ridiculous amount of demolition going on near my BirdNET-Pi right now which has created some false-positives for the more guttural species (e.g., Mourning Dove, Common Grackle, Great Horned Owl).''
+''Please note that I use my system for lots of tinkering and occasionally break it on purpose, or rebuild it from scratch for testing. If any of these example pages seem strange or doesn't load, that may be why.''
 
 == Uninstall ==
 To remove BirdNET-Pi, run the included '''''uninstall.sh''''' script as the ${BIRDNET_USER}.
