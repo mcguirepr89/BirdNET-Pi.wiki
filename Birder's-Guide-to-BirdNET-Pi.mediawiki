@@ -60,7 +60,7 @@ In this section, you will give your new Raspberry Pi an operating system on top 
 
 '''NOTE: BirdNET-Pi requires the 64-bit (arm64) version of RaspiOS'''
 
-You can find the latest image [https://birdnetwiki.pmcgui.xyz/wiki/Birder%27s_Guide_to_BirdNET-Pi#Install_the_base_operating_system_.28OS.29 here] or use the links below.
+You can find the latest image [https://downloads.raspberrypi.org/raspios_arm64/images/ here] or use the links below.
 
 === Download and flash OS image to SD card ===
 
@@ -69,7 +69,7 @@ Right-click and open '''[https://birdnetwiki.pmcgui.xyz/wiki/Step-By-Step_OS_Ins
 #'''Download the RaspiOS operating system image to your computer'''
 #: (See #1 from [https://birdnetwiki.pmcgui.xyz/wiki/Step-By-Step_OS_Installation#Download_the_RaspiOS_operating_system_image_to_your_computer the step-by-step guide] for screenshots of this section.)
 #:Right-click the download link below and select "Save link as . . ." or "Download Linked File" to start the download.
-#:'''RaspiOS-Full-arm64''' [http://downloads.raspberrypi.org/raspios_arm64/images/raspios_arm64-2021-05-28/2021-05-07-raspios-buster-arm64.zip Download Latest Version] -- '''May 07, 2021'''
+#:'''RaspiOS-Full-arm64''' [https://downloads.raspberrypi.org/raspios_arm64/images/raspios_arm64-2021-11-08/2021-10-30-raspios-bullseye-arm64.zip Download Latest Version] -- '''October 10, 2021'''
 #'''Download Etcher for your computer's operating system from [https://www.balena.io/etcher/ the Etcher downloads page] or use one of the links below:'''
 #: (See #2 from [https://birdnetwiki.pmcgui.xyz/wiki/Step-By-Step_OS_Installation#Download_Etcher_for_your_computer.27s_operating_system the step-by-step guide] for screenshots of this section.)
 #: Choose the download option below that corresponds to your computer's operating system.
