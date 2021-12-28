@@ -1,1 +1,1 @@
-[DIY Low Cost, Low Noise Stereo Recording](https://github.com/DD4WH/SASS/wiki/Stereo-recording-low-noise-low-cost-system)
+[DIY Low Cost, Low Noise Stereo Recording](https://github.com/DD4WH/SASS/wiki/Stereo--(Mono)-recording-low-noise-low-cost-system)
