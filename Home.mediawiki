@@ -53,6 +53,9 @@ My personal instance of the BirdNET-Pi is available to peruse:
 And @CaiusX's installation
 ;'''https://birds.naturestation.net'''
 
+And @svardsten's installation
+;'''https://birdnet.svardsten.net'''
+
 ''Please note that I use my system for lots of tinkering and occasionally break it on purpose, or rebuild it from scratch for testing. If any of these example pages seem strange or do not load, that may be why.''
 
 == Uninstall ==
