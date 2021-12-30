@@ -54,7 +54,7 @@ And @CaiusX's installation
 ;'''https://birds.naturestation.net'''
 
 And @Svardsten53's installation
-;'''https://birdnet.svardsten.net'''
+;'''https://birdnet.svardsten.se'''
 
 ''Please note that I use my system for lots of tinkering and occasionally break it on purpose, or rebuild it from scratch for testing. If any of these example pages seem strange or do not load, that may be why.''
 
