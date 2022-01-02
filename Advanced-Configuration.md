@@ -123,7 +123,7 @@ https://birdnetlog.pmcgui.xyz {
 }
 
 ```
-With `BIRDNETPI_URL=https://birdnetpi.pmcgui.xyz`, the links that are found in `homepage/menu.html` for the "BirdNET-Lite Log" and "Extraction Log" _are_ altered, this time changed to "https://birdnetlog.pmcgui.xyz" and "https://extractionlog.pmcgui.xyz," respectively.
+With values in place for `BIRDNETLOG_URL` and `EXTRACTIONLOG_URL`, the links that are found in `homepage/menu.html` for the "BirdNET-Lite Log" and "Extraction Log" _are_ altered, this time changed to "https://birdnetlog.pmcgui.xyz" and "https://extractionlog.pmcgui.xyz," respectively.
 
 Since this installation is public, you'll notice that two new site-blocks have been added which will handle reverse-proxying requests to the `gotty` webservers using the encrypted and already-opened port 443.
 
