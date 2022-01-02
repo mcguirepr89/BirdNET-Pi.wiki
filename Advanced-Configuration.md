@@ -89,7 +89,7 @@ Type:`CNAME`---Domain:`https://extractionlog.pmcgui.xyz`--->Cannonical Name:`bir
 ```
 ...
 BIRDNETPI_URL=https://birdnetpi.pmcgui.xyz
-EXTRACTIONLOGURL=https://extractionlog.pmcgui.xyz
+EXTRACTIONLOG_URL=https://extractionlog.pmcgui.xyz
 BIRDNETLOG_URL=https://birdnetlog.pmcgui.xyz
 ...
 ```
