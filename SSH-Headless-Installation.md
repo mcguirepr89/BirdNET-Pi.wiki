@@ -3,7 +3,7 @@
    ![](https://birdnetwiki.pmcgui.xyz/images/5/55/Imager1.png)
 1. Scoll to the bottom of "Choose OS" to "Use custom"<br>
    ![](https://birdnetwiki.pmcgui.xyz/images/f/f0/Imager2.png)
-1. Select your UNZIPPED RaspiOS-ARM64 image<br>
+1. Select your RaspiOS-ARM64 image<br>
    ![](https://birdnetwiki.pmcgui.xyz/images/thumb/0/04/Imager3.png/800px-Imager3.png)
 1. Choose the appropriate storage device to flash the image (your SD card)<br>
    ![](https://birdnetwiki.pmcgui.xyz/images/thumb/9/9e/Imager4.png/800px-Imager4.png)
