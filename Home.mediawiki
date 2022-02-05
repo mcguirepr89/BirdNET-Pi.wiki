@@ -16,16 +16,18 @@ Definitely [https://birdnet.cornell.edu checkout the project].
 
 == Features ==
 * 24/7 recording and BirdNET-Lite analysis
+* [https://app.birdweather.com BirdWeather] integration (you will need to be issued a BirdWeather ID -- for now, request that from [https://github.com/mcguirepr89/BirdNET-Pi/discussions/82 @timsterc here])
 * Web interface access to all data and logs
+* Web Terminal
+* [https://tinyfilemanager.github.io/ Tiny File Manager]
 * Automatic extraction of detected data (creating audio clips of detected bird sounds)
 * Spectrograms available for all extractions
-* app.BirdWeather.com integration
 * MariaDB integration
 * NoMachine remote desktop (for personal use only)
 * Live audio stream
 * Integrated phpSysInfo
 * New species mobile notifications from Pushed.co (for iOS users only)
-* Localisation supported
+* Localization supported
 
 == Quick Install ==
 === Prerequisites ===
@@ -33,7 +35,7 @@ Definitely [https://birdnet.cornell.edu checkout the project].
 :* A USB microphone
 
 === Option 1 -- Install All Services (Recommended) ===
-# In the terminal run <code>curl -s <nowiki>https://raw.githubusercontent.com/mcguirepr89/BirdNET-Pi/main/newinstaller.sh</nowiki> | bash</code>
+# In the terminal run <code>curl -s <nowiki>https://raw.githubusercontent.com/mcguirepr89/BirdNET-Pi/main/newinstaller.sh</nowiki> | bash && sudo reboot</code>
 
 === Option 2 -- Pre-fill birdnet.conf ===
 # In the terminal run: <code>git clone <nowiki>https://github.com/mcguirepr89/BirdNET-Pi.git</nowiki> ~/BirdNET-Pi</code>
@@ -41,10 +43,8 @@ Definitely [https://birdnet.cornell.edu checkout the project].
 # Run <code>~/BirdNET-Pi/scripts/install_birdnet.sh</code>
 
 == Access your new BirdNET-Pi ==
-If you configure BirdNET-Pi with the Caddy server, you can view and listen to your extractions from any web browser/device that uses the same WiFi network as the BirdNET-Pi.
 
 *Go to http://birdnetpi.local to listen to your original data, your extracted data, and the live audio stream.
-:* The "User Name" to access the live audio stream is "birdnet", while the password is whatever you set as the CADDY_PWD in the /etc/birdnet/birdnet.conf file. (during installation). You will also use those credentials to access the "Processed" directory.
 
 == Examples ==
 My personal instance of the BirdNET-Pi is available to peruse: 
