@@ -31,8 +31,8 @@ Definitely [https://birdnet.cornell.edu checkout the project].
 
 == Quick Install ==
 === Prerequisites ===
-:* An updated RaspiOS for AArch64 that has locale, WiFi, time-zone, and pi user password set. A guide is available [https://birdnetwiki.pmcgui.xyz/wiki/Birder%27s_Guide_to_BirdNET-Pi#Install_the_base_operating_system_.28OS.29 here]. 64GB SD card for best performance.
-:* A USB microphone
+:* An SD card with the latest version of RaspiOS-ARM64 (Lite recommended, but full also works). Get the [https://downloads.raspberrypi.org/raspios_lite_arm64/images/ lite image here] and the [https://downloads.raspberrypi.org/raspios_full_arm64/images/ full image here]
+:* A USB microphone/soundcard
 
 === Option 1 -- Install All Services (Recommended) ===
 # In the terminal run <code>curl -s <nowiki>https://raw.githubusercontent.com/mcguirepr89/BirdNET-Pi/main/newinstaller.sh</nowiki> | bash && sudo reboot</code>
