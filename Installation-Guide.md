@@ -23,7 +23,7 @@
    <img src="https://raw.githubusercontent.com/mcguirepr89/BirdNET-Pi-assets/main/9.png" /><br>
    <img src="https://raw.githubusercontent.com/mcguirepr89/BirdNET-Pi-assets/main/10.png" /><br>
    <img src="https://raw.githubusercontent.com/mcguirepr89/BirdNET-Pi-assets/main/11.png" />
-1. When the Raspberry Pi Imager is finished writing to the SD card, go ahead an insert the SD card into the Raspberry Pi and boot up. Allow 3-5 minutes before proceeding to the next step.
+1. When the Raspberry Pi Imager is finished writing to the SD card, go ahead and insert the SD card into the Raspberry Pi and boot up. Allow 3-5 minutes before proceeding to the next step.
 1. Next, you will need a terminal emulator with SSH support to connect to the Raspberry Pi via SSH using the password set in step #5.<br>
    MacOS and Linux users already have built-in terminals, but Windows users will need to install a terminal emulator.<br> 
    PuTTY is the most highly recommended and well documented for Windows.<br>
