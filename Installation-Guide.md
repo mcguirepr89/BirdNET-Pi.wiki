@@ -29,7 +29,7 @@
    PuTTY is the most highly recommended and well documented for Windows.<br>
    [(Download here)](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html)<br>
 1. Using the terminal emulator, first try to connect to the Raspberry Pi using its self-assigned hostname, 'raspberrypi.local'.<br> 
-   PuTTY users will need to be sure they are connecting to port 22 and using the 'pi' user to connect.<br>
+   PuTTY users will need to be sure they are connecting to port 22 and using the 'pi' user to connect.<br> (Please excuse the misspelled demo hostname!)
    <img src="https://raw.githubusercontent.com/mcguirepr89/BirdNET-Pi-assets/main/12.png" /><br>
    The first time you connect, you need to exchange public keys with the Pi. Just type 'yes' to do so.<br>
    <img src="https://raw.githubusercontent.com/mcguirepr89/BirdNET-Pi-assets/main/13.png" /><br>
