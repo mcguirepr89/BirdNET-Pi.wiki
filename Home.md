@@ -31,6 +31,7 @@ Definitely [check out the project](https://birdnet.cornell.edu)!
 * MariaDB integration
 * NoMachine remote desktop (for personal use only)
 * Live audio stream
+* Adminer database maintenance
 * Integrated phpSysInfo
 * New species mobile notifications from Pushed.co (for iOS users only)
 * Localization supported
