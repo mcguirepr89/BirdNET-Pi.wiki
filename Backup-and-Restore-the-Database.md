@@ -1,4 +1,4 @@
-Hello! This is a discussion dedicated to backing up and restoring the MariaDB. The steps I outline here are the recommended backup and restoration methods.
+The steps I outline here are the recommended backup and restoration methods.
 
 ## Using the "Database Maintenance" Tool (Adminer)
 You can very easily create a backup of your database using the "System" > "Tools" > "Database Maintenance" tool. 
