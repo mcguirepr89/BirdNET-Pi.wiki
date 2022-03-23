@@ -1,5 +1,4 @@
-# Soon to be out-dated -- DB switching to SQLite -- backups will _pretty much_ be the same
-
+# Soon to be out-dated -- DB switching to SQLite -- backups will simply require copying the `/home/pi/BirdNET-Pi/scripts/birds.db` file
 The steps I outline here are the recommended backup and restoration methods.
 
 ## Using the "Database Maintenance" Tool (Adminer)
