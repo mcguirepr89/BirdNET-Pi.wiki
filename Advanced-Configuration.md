@@ -1,4 +1,6 @@
-# Under construction
+# Out of date! For reference only! An updated "Advanced Configuration" page is coming soon(ish) -- March, 23rd, 2022
+
+
 BirdNET-Pi has several configuration settings that can change how it operates. Those settings are organized below by which piece of BirdNET-Pi the setting affects.
 
 # BirdNET-Pi Settings
