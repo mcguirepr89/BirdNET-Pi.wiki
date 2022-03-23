@@ -1,3 +1,5 @@
+# Soon to be out-dated -- DB switching to SQLite -- backups will _pretty much_ be the same
+
 The steps I outline here are the recommended backup and restoration methods.
 
 ## Using the "Database Maintenance" Tool (Adminer)
