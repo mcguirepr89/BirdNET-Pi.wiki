@@ -41,7 +41,7 @@
 1. Once connected to the Raspberry Pi, paste the installation one-liner into the terminal and press "Enter"<br>
    (Please excuse the out-dated installation one-liner in the photo. Use the installation one-liner from this guide, NOT from the photo below.)<br>
    ```
-   curl -s https://raw.githubusercontent.com/mcguirepr89/BirdNET-Pi/main/newinstaller.sh | bash | tee -a installation.log 2>&1 && sudo reboot
+   curl -s https://raw.githubusercontent.com/mcguirepr89/BirdNET-Pi/main/newinstaller.sh | bash
    ```
    <img src="https://raw.githubusercontent.com/mcguirepr89/BirdNET-Pi-assets/main/16.png" /><br>
 1. Let the installation run (it may take a little while)
