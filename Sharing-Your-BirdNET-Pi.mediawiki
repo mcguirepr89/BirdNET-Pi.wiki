@@ -1,3 +1,9 @@
+Note:
+This documentation will soon be outdated, but is still here for reference. The process by which users can share data is being simplified. It will soon look like this:
+# Install BirdNET-Pi
+# If interested, request a hostname from me with your location (state, country, town, region, park name, something that makes sense) and I will register the hostname on your behalf. Example: Location=Virginia Hostname=https://virginia.birdnetpi.com
+# Once the DNS record for your new hostname has propagated, you will enter your new hostname URL into the "Tools" > "Settings" > "Advanced Settings" page's "Custom URL" -- DON'T FORGET TO SET A WEBPAGE PASSWORD WHEN YOU MAKE YOUR INSTALLATION PUBLIC
+
 __TOC__
 
 Anyone interested in sharing their BirdNET-Pi installation with friends, colleagues, and the whole rest of the world can use this as a reference for setting up their own previously-purchased custom domain name OR a new, totally free <em>host</em>name from [https://noip.com NoIP.com] to do just that!<br><br>
