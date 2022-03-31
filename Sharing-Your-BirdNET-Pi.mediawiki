@@ -158,7 +158,7 @@ when IP changes  || birdnetpi.ddns.net              | ISP or LTE carrier
 
 == Bonus! ==
 
-If you would like to claim a subdomain of https://birdnetpi.com, let me know in an issue, discussion, or [[mailto:mcguirepr89@gmail.com|email]] and I will point a subdomain of your choosing to your installation.
+If you would like to claim a subdomain of https://birdnetpi.com, let me know in an issue, discussion, or [mailto:mcguirepr89@gmail.com?Subject=BirdNET-Pi%20Subdomain%20Request&body=I%20would%20like%20to%20make%20my%20installation%20available%20on%20birdnetpi.com] and I will point a subdomain of your choosing to your installation.
 If I've issued you a subdomain under birdnetpi.com, the last thing you'll want to do is replace your Custom URL with https://yoursubdomain.birdnetpi.com to fetch its SSL certificates and finish the registration. If you own your own domain and want to ''also'' be reachable at a birdnetpi.com subdomain, you can add https://yoursubdomain.birdnetpi.com next to the domain you own in the <code>/etc/caddy/Caddyfile</code> file and then <code>sudo systemctl reload caddy</code> to fetch the certificates.
 
 Happy birding!
