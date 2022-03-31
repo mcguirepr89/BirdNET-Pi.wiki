@@ -28,8 +28,7 @@ Definitely [check out the project](https://birdnet.cornell.edu)!
 * FTP server included
 * Automatic extraction of detected data (creating audio clips of detected bird sounds)
 * Spectrograms available for all extractions
-* MariaDB integration
-* NoMachine remote desktop (for personal use only)
+* SQLite integration
 * Live audio stream
 * Adminer database maintenance
 * Integrated phpSysInfo
