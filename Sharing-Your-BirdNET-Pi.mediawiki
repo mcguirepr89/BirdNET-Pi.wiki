@@ -67,7 +67,7 @@ If you have a static IP address, this will be easy for you. There are basically 
 * Input your domain in the '''''BirdNET-Pi URL''''' under "Custom URL"
 * Click "Update Settings" and wait about 20 seconds and then go to your domain's URL.
 
-==== [[Sharing-Your-BirdNET-Pi#I_do_not_own_a_domain-2|I do not own a domain]] ====
+==== [[Sharing-Your-BirdNET-Pi#I_do_not_own_a_domain|I do not own a domain]] ====
 ----
 
 === My WAN Has A Dynamic IP ===
