@@ -119,8 +119,7 @@ when IP changes  || birdnetpi.ddns.net              | ISP or LTE carrier
 * Using the navigation panel on the left side of the NoIP web page, select ''Dynamic DNS''--->''No-IP Hostnames''. Ensure the ''IP/Target'' value for the ''Hostname'' points to your current public IP address. (See [[Sharing Your BirdNET-Pi#What You Should Know First| the second sub-bullet from 'What You Should Know First']] if you don't know this value.)
 
 ===== Register 1 DNS CNAME Record =====
-* Create 1 ''CNAME'' records for the BirdNET-Pi's main web page that points to the hostname you setup in the step above.
-::- This ''CNAME''s should point to your new NoIP Hostname. 
+* Create 1 ''CNAME'' record for the domain you own that points to the No-IP hostname you setup in the step above.
 
 ===== Verify the records =====
 * [https://dnschecker.org/all-dns-records-of-domain.php Use a DNS lookup tool] to be sure that your NoIP Hostname resolves to your IP address '''BEFORE''' you move onto the next steps.
@@ -140,14 +139,14 @@ when IP changes  || birdnetpi.ddns.net              | ISP or LTE carrier
 
 ==== I do not own a domain ====
 
-===== Register 1 Hostnames with NoIP.com =====
+===== Register 1 Hostname with NoIP.com =====
 * Go to https://noip.com and sign up for a free account. Go through all of the registration procedures, that is to say, confirm the account through the email account confirmation link.
 * Directly from [https://my.noip.com NoIP.com's] ''Dashboard'', use the ''Quick Add'' box to create a new ''Hostname''. Select any ''Domain'' from the list and leave the ''Record Type'' to ''A''.
 * Using the navigation panel on the left side of the NoIP web page, select ''Dynamic DNS''--->''No-IP Hostnames''. Ensure the ''IP/Target'' value for the ''Hostname'' points to your current public IP address. (See [[Sharing Your BirdNET-Pi#What You Should Know First| the second sub-bullet from 'What You Should Know First']] if you don't know this value.)
 
 
 ===== Verify the records =====
-* [https://dnschecker.org/all-dns-records-of-domain.php Use a DNS lookup tool] to be sure that all 3 ''CNAME'' records exist '''BEFORE''' you move onto the next steps.
+* [https://dnschecker.org/all-dns-records-of-domain.php Use a DNS lookup tool] to be sure that your NoIP Hostname resolves to your IP address '''BEFORE''' you move onto the next steps.
 
 ===== Install the NoIP DUC =====
 * Run BirdNET-Pi's included DUC installation script, <code>sudo ${HOME}/BirdNET-Pi/scripts/install_noip2.sh</code>.
