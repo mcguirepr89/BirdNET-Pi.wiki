@@ -22,14 +22,14 @@ Definitely [check out the project](https://birdnet.cornell.edu)!
 * 24/7 recording and BirdNET-Lite analysis
 * [BirdWeather](https://app.birdweather.com) integration (you will need to be issued a BirdWeather ID -- for now, request that from [@timsterc here](https://github.com/mcguirepr89/BirdNET-Pi/discussions/82))
 * Web interface access to all data and logs
-* Web Terminal
+* [GoTTY](https://github.com/yudai/gotty) Web Terminal
 * [Tiny File Manager](https://tinyfilemanager.github.io/)
 * FTP server included
 * Automatic extraction of detected data (creating audio clips of detected bird sounds)
 * Spectrograms available for all extractions
 * SQLite integration
-* Live audio stream
-* Adminer database maintenance
-* Integrated phpSysInfo
-* New species mobile notifications from Pushed.co (for iOS users only)
+* [IceCast2](https://icecast.org/) Live audio stream
+* [Adminer database maintenance](https://www.adminer.org/)
+* Integrated [phpSysInfo](https://github.com/phpsysinfo/phpsysinfo)
+* New species mobile notifications from [Pushed.co](https://pushed.co/quick-start-guide) (for iOS users only)
 * Localization supported
