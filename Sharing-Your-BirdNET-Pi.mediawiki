@@ -122,7 +122,7 @@ when IP changes  || birdnetpi.ddns.net              | ISP or LTE carrier
 * Create 1 ''CNAME'' record for the domain you own that points to the No-IP hostname you setup in the step above.
 
 ===== Verify the records =====
-* [https://dnschecker.org/all-dns-records-of-domain.php Use a DNS lookup tool] to be sure that your NoIP Hostname resolves to your IP address '''BEFORE''' you move onto the next steps.
+* [https://dnschecker.org/all-dns-records-of-domain.php Use a DNS lookup tool] to be sure that your NoIP Hostname resolves to your IP address and that the CNAME for the domain you own which points to the NoIP Hostname resolves '''BEFORE''' you move onto the next steps.
 
 ===== Change your BirdNET-Pi Advanced Settings =====
 * Using the web interface, go to "Tools" > "Settings" > "Advanced Settings"
@@ -144,9 +144,14 @@ when IP changes  || birdnetpi.ddns.net              | ISP or LTE carrier
 * Directly from [https://my.noip.com NoIP.com's] ''Dashboard'', use the ''Quick Add'' box to create a new ''Hostname''. Select any ''Domain'' from the list and leave the ''Record Type'' to ''A''.
 * Using the navigation panel on the left side of the NoIP web page, select ''Dynamic DNS''--->''No-IP Hostnames''. Ensure the ''IP/Target'' value for the ''Hostname'' points to your current public IP address. (See [[Sharing Your BirdNET-Pi#What You Should Know First| the second sub-bullet from 'What You Should Know First']] if you don't know this value.)
 
-
 ===== Verify the records =====
 * [https://dnschecker.org/all-dns-records-of-domain.php Use a DNS lookup tool] to be sure that your NoIP Hostname resolves to your IP address '''BEFORE''' you move onto the next steps.
+
+===== Change your BirdNET-Pi Advanced Settings =====
+* Using the web interface, go to "Tools" > "Settings" > "Advanced Settings"
+* Input a '''''Webpage''''' password under "BirdNET-Pi Password"
+* Input your domain in the '''''BirdNET-Pi URL''''' under "Custom URL"
+* Click "Update Settings" and wait about 20 seconds and then go to your domain's URL.
 
 ===== Install the NoIP DUC =====
 * Run BirdNET-Pi's included DUC installation script, <code>sudo ${HOME}/BirdNET-Pi/scripts/install_noip2.sh</code>.
