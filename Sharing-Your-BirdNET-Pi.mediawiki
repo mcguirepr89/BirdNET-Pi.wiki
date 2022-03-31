@@ -1,13 +1,9 @@
-Note:
-This documentation will soon be outdated, but is still here for reference. The process by which users can share data is being simplified. It will soon look like this:
-# Install BirdNET-Pi
-# If interested, request a hostname from me with your location (state, country, town, region, park name, something that makes sense) and I will register the hostname on your behalf. Example: Location=Virginia Hostname=https://virginia.birdnetpi.com
-# Once the DNS record for your new hostname has propagated, you will enter your new hostname URL into the "Tools" > "Settings" > "Advanced Settings" page's "Custom URL" -- DON'T FORGET TO SET A WEBPAGE PASSWORD WHEN YOU MAKE YOUR INSTALLATION PUBLIC
 
-__TOC__
 
 Anyone interested in sharing their BirdNET-Pi installation with friends, colleagues, and the whole rest of the world can use this as a reference for setting up their own previously-purchased custom domain name OR a new, totally free <em>host</em>name from [https://noip.com NoIP.com] to do just that!<br><br>
 This guide has two sections: one for those who have a static public IP address, and one for the rest of us (i.e., you have a dynamic public IP address).
+
+__TOC__
 
 == What You Should Know First ==
 
@@ -150,7 +146,7 @@ when IP changes  || birdnetpi.ddns.net              | ISP or LTE carrier
 ===== Change your BirdNET-Pi Advanced Settings =====
 * Using the web interface, go to "Tools" > "Settings" > "Advanced Settings"
 * Input a '''''Webpage''''' password under "BirdNET-Pi Password"
-* Input your domain in the '''''BirdNET-Pi URL''''' under "Custom URL"
+* Input your NoIP hostname in the '''''BirdNET-Pi URL''''' under "Custom URL"
 * Click "Update Settings" and wait about 20 seconds and then go to your domain's URL.
 
 ===== Install the NoIP DUC =====
@@ -159,3 +155,10 @@ when IP changes  || birdnetpi.ddns.net              | ISP or LTE carrier
 * Set the update interval to 5 (minutes)
 * Answer "no" when asked if any scripts should be run when a new IP is detected.
 * This script runs in the background and will update the NoIP.com hostname ''A'' record any time a change is detected in BirdNET-Pi's public IP address, which will ensure that all requests to your domain resolve to the BirdNET-Pi's current public IP address.
+
+== Bonus! ==
+
+If you would like to claim a subdomain of https://birdnetpi.com, let me know in an issue, discussion, or [[mailto:mcguirepr89@gmail.com|email]] and I will point a subdomain of your choosing to your installation.
+If I've issued you a subdomain under birdnetpi.com, the last thing you'll want to do is replace your Custom URL with https://yoursubdomain.birdnetpi.com to fetch its SSL certificates and finish the registration. If you own your own domain and want to ''also'' be reachable at a birdnetpi.com subdomain, you can add https://yoursubdomain.birdnetpi.com next to the domain you own in the <code>/etc/caddy/Caddyfile</code> file and then <code>sudo systemctl reload caddy</code> to fetch the certificates.
+
+Happy birding!
