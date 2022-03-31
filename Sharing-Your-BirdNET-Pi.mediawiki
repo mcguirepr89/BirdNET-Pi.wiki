@@ -14,8 +14,8 @@ This guide has two sections: one for those who have a static public IP address, 
 * How to create a DHCP reservation for BirdNET-Pi and how to forward ports on your router
 * Your public IP address, and whether it is static (always stays the same) or dynamic (it does not stay the same)
 ::- If you are unsure whether your public IP address is static or dynamic, it is probably dynamic. You usually have to request (and pay extra for) a static IP address from your ISP.
-::- To find out the BirdNET-Pi's public IP address at any given time, issue <code>curl -4 ifconfig.co</code> from the BirdNET-Pi's terminal or SSH connection.
-* If you own your own domain name, how to setup an ''A'' record and a ''CNAME'' record with your domain name provider
+::- To find out the BirdNET-Pi's public IP address at any given time, go to "Tools" > "System Info" and scroll down to the "Viewer" section wherein you will find the "Public IP:" listed.
+* If you own your own domain name, how to register an ''A'' record and a ''CNAME'' record with your domain registrar
 
 == Getting Started ==
 === For Everyone ===
@@ -28,6 +28,7 @@ We need to tell DHCP that BirdNET-Pi wants to permanently reserve an IP address 
 
 Consult your router's manual for how to set a DHCP reservation. It doesn't matter what IP address is reserved, so long as a reservation exists. (If you are absolutely sure that your router does not support DHCP reservations, you can configure the BirdNET-Pi to use a static IP address. I will not document those steps here.)<br><br>
 ::::'''Note''':If you are able to track down the page for port forwarding but not for setting up DHCP reservations, don't worry. If you have the ability to utilize port forwarding, but cannot configure DHCP reservations, it means the router is doing it for you in the background.
+
 ==== Configure Port Forwarding ====
 Port forwarding is the process of configuring the router to ''forward'' requests it receives on a specific port --ports 80 and 443 in our case-- to a specific host on the network --'birdnetpi' (hostname) in our case.
 ```
@@ -52,23 +53,24 @@ Port forwarding is the process of configuring the router to ''forward'' requests
 ```
 Again, consult your router's manual for how to configure port forwarding. Note that your router's terminology for this process may be different, e.g., "port redirection" or perhaps may be tucked into "routing" features.
 ----
-=== Static IP ===
+
+=== My WAN Has A Static IP ===
 If you have a static IP address, this will be easy for you. There are basically 2 steps to complete after the steps above, though they differ depending on whether you own a domain or not.
-==== I have a domain ====
-===== Create A and CNAME DNS records =====
+
+==== I own a domain ====
+===== Create DNS A record =====
 * Set an ''A'' record for your domain named "@" that points to your static public IP address.
-* Create 2 ''CNAME'' records: 1 for the BirdNET-Lite logging page, and 1 for the Audio Extraction logging page.
-::- These ''CNAME''s should point to your domain. For example, "birdnetlog.yourdomain.com" would be a ''CNAME'' named "birdnetlog" that points to "yourdomain.com"
-* Use a DNS lookup tool, [https://dnschecker.org/all-dns-records-of-domain.php (this works well enough)], to be sure that your domain resolves to your IP address and that the ''CNAME'' records have populated '''BEFORE''' you move onto Step 2, else Step 2 will not work.
-===== Adjust your birdnet.conf file and update =====
-* Edit the ''birdnet.conf'' file in the BirdNET-Pi directory. There is a tool for this on the "Tools" page of http://birdnetpi.local or it can be done manually via the Raspberry Pi text editor. 
-::- In the ''Web-hosting/Caddy File-server'' section of ''birdnet.conf'', input the URLs that correspond to the DNS records from Step 1 for the BIRDNETPI_URL, EXTRACTIONLOG_URL, and BIRDNETLOG_URL variables. Be sure to include "https://". Don't forget to save!
-* After editing ''birdnet.conf'', go to http://birdnetpi.local/scripts and click ''Update BirdNET-Pi'' and confirm the update.
-* After a few minutes, go to your domain to see it work! (Some ISPs/Routers/Modems don't handle internal request well and may redirect you to another page or just ignore the request altogether. Don't worry, though, this isn't what others will see. Use your phone's LTE connection to test.)
-==== I do not have a domain ====
-See [[Sharing-Your-BirdNET-Pi#I_do_not_have_a_domain-2|the section]] below.
+* Use a DNS lookup tool, [https://dnschecker.org/all-dns-records-of-domain.php (this works well enough)], to be sure that your domain resolves to your IP address '''BEFORE''' you move onto Step 2, else Step 2 will not work.
+===== Change your BirdNET-Pi Advanced Settings =====
+* Using the web interface, go to "Tools" > "Settings" > "Advanced Settings"
+* Input a '''''Webpage''''' password under "BirdNET-Pi Password"
+* Input your domain in the '''''BirdNET-Pi URL''''' under "Custom URL"
+* Click "Update Settings" and wait about 20 seconds and then go to your domain's URL.
+
+==== [[Sharing-Your-BirdNET-Pi#I_do_not_own_a_domain-2|I do not own a domain]] ====
 ----
-=== Dynamic IP ===
+
+=== My WAN Has A Dynamic IP ===
 If your Internet Service Provider or LTE Carrier issues your network a ''dynamic'' public IP address, hosting public web services becomes very difficult to manage. What is available one day is suddenly not reachable the next and you would have to reconfigure all of your DNS records each time to fix things again.
 
 
@@ -109,53 +111,47 @@ when IP changes  || birdnetpi.ddns.net              | ISP or LTE carrier
 |                                   |       +----------------+
 +-----------------------------------+
 ```
-==== I have a domain ====
+==== I own a domain ====
 
 ===== Register 1 Hostname with NoIP.com =====
 * Go to https://noip.com and sign up for a free account. Go through all of the registration procedures, that is to say, confirm the account through the email account confirmation link.
 * Directly from [https://my.noip.com NoIP.com's] ''Dashboard'', use the ''Quick Add'' box to create a new ''Hostname''. Select any ''Domain'' from the list and leave the ''Record Type'' to ''A''.
 * Using the navigation panel on the left side of the NoIP web page, select ''Dynamic DNS''--->''No-IP Hostnames''. Ensure the ''IP/Target'' value for the ''Hostname'' points to your current public IP address. (See [[Sharing Your BirdNET-Pi#What You Should Know First| the second sub-bullet from 'What You Should Know First']] if you don't know this value.)
 
-===== Register 3 CNAME records =====
-* Create 3 ''CNAME'' records: 1 for the BirdNET-Pi's main web page, 1 for the BirdNET-Lite logging page, and 1 for the Audio Extraction logging page.
-::- These ''CNAME''s should ''all'' point to your new NoIP Hostname. 
+===== Register 1 DNS CNAME Record =====
+* Create 1 ''CNAME'' records for the BirdNET-Pi's main web page that points to the hostname you setup in the step above.
+::- This ''CNAME''s should point to your new NoIP Hostname. 
 
 ===== Verify the records =====
-* [https://dnschecker.org/all-dns-records-of-domain.php Use a DNS lookup tool] to be sure that your NoIP Hostname resolves to your IP address, and that all 3 ''CNAME'' records exist '''BEFORE''' you move onto the next steps.
+* [https://dnschecker.org/all-dns-records-of-domain.php Use a DNS lookup tool] to be sure that your NoIP Hostname resolves to your IP address '''BEFORE''' you move onto the next steps.
 
-===== Adjust your birdnet.conf file and update =====
-* Edit the ''birdnet.conf'' file in the BirdNET-Pi directory. There is a tool for this on the "Tools" page of http://birdnetpi.local or it can be done manually via the Raspberry Pi text editor.
-::- In the ''Web-hosting/Caddy File-server'' section of ''birdnet.conf'', input the URLs that correspond to the ''CNAME'' records from above for the BIRDNETPI_URL, EXTRACTIONLOG_URL, and BIRDNETLOG_URL variables. Be sure to include "https://". Don't forget to save!
-* After editing ''birdnet.conf'', go to http://birdnetpi.local/scripts and click ''Update BirdNET-Pi'' and confirm the update.
-* After a few minutes, go to your domain to see it work! (Some ISPs/Routers/Modems don't handle internal request well and may redirect you to another page or just ignore the request altogether. Don't worry, though, this isn't what others will see. Use your phone's LTE connection to test.)
+===== Change your BirdNET-Pi Advanced Settings =====
+* Using the web interface, go to "Tools" > "Settings" > "Advanced Settings"
+* Input a '''''Webpage''''' password under "BirdNET-Pi Password"
+* Input your domain in the '''''BirdNET-Pi URL''''' under "Custom URL"
+* Click "Update Settings" and wait about 20 seconds and then go to your domain's URL.
 
 ===== Install the NoIP DUC =====
 * Run BirdNET-Pi's included DUC installation script, <code>sudo ${HOME}/BirdNET-Pi/scripts/install_noip2.sh</code>.
 * When prompted, enter the email address and password that you use as login credentials for noip.com.
 * Set the update interval to 5 (minutes)
 * Answer "no" when asked if any scripts should be run when a new IP is detected.
-* This script runs in the background and will update the NoIP.com hostname ''A'' records any time a change is detected in BirdNET-Pi's public IP address, which will ensure that all requests to your domain resolve to the BirdNET-Pi's current public IP address.
+* This script runs in the background and will update the NoIP.com hostname ''A'' record any time a change is detected in BirdNET-Pi's public IP address, which will ensure that all requests to your domain resolve to the BirdNET-Pi's current public IP address.
 
-==== I do not have a domain ====
+==== I do not own a domain ====
 
-===== Register 3 Hostnames and 1 Group with NoIP.com =====
+===== Register 1 Hostnames with NoIP.com =====
 * Go to https://noip.com and sign up for a free account. Go through all of the registration procedures, that is to say, confirm the account through the email account confirmation link.
-* Directly from [https://my.noip.com NoIP.com's] ''Dashboard'', use the ''Quick Add'' box to create 3 new ''Hostnames''. Select any ''Domain'' from the list and leave the ''Record Type'' to ''A'' for each. Name them something related to their function, as one will act as the main web page, one as the BirdNET-Lite log viewing page, and one as the Audio Extraction log viewing page.
-* Using the navigation panel on the left side of the NoIP web page, select ''Dynamic DNS''--->''No-IP Hostnames''. Ensure the ''IP/Target'' value for the ''Hostnames'' points to your current public IP address. (See [[Sharing Your BirdNET-Pi#What You Should Know First| the second sub-bullet from 'What You Should Know First']] if you don't know this value.)
-* Using the same navigation panel as above, select ''Dynamic DNS''--->''Groups''. Click ''Add Group'', name the group "birdnetpi," and click the text box under ''Grouped Hostnames''. Add all 3 hostnames to this group and save.
+* Directly from [https://my.noip.com NoIP.com's] ''Dashboard'', use the ''Quick Add'' box to create a new ''Hostname''. Select any ''Domain'' from the list and leave the ''Record Type'' to ''A''.
+* Using the navigation panel on the left side of the NoIP web page, select ''Dynamic DNS''--->''No-IP Hostnames''. Ensure the ''IP/Target'' value for the ''Hostname'' points to your current public IP address. (See [[Sharing Your BirdNET-Pi#What You Should Know First| the second sub-bullet from 'What You Should Know First']] if you don't know this value.)
+
 
 ===== Verify the records =====
 * [https://dnschecker.org/all-dns-records-of-domain.php Use a DNS lookup tool] to be sure that all 3 ''CNAME'' records exist '''BEFORE''' you move onto the next steps.
 
-===== Adjust your birdnet.conf file and update =====
-* Edit the ''birdnet.conf'' file in the BirdNET-Pi directory. There is a tool for this on the "Tools" page of http://birdnetpi.local or it can be done manually via the Raspberry Pi text editor.
-::- In the ''Web-hosting/Caddy File-server'' section of ''birdnet.conf'', input the URLs that correspond to the ''CNAME'' records from above for the BIRDNETPI_URL, EXTRACTIONLOG_URL, and BIRDNETLOG_URL variables. Be sure to include "https://". Don't forget to save!
-* After editing ''birdnet.conf'', go to http://birdnetpi.local/scripts and click ''Update BirdNET-Pi'' and confirm the update.
-* After a few minutes, go to your domain to see it work! (Some ISPs/Routers/Modems don't handle internal request well and may redirect you to another page or just ignore the request altogether. Don't worry, though, this isn't what others will see. Use your phone's LTE connection to test.)
-
 ===== Install the NoIP DUC =====
 * Run BirdNET-Pi's included DUC installation script, <code>sudo ${HOME}/BirdNET-Pi/scripts/install_noip2.sh</code>.
 * When prompted, enter the email address and password that you use as login credentials for noip.com.
 * Set the update interval to 5 (minutes)
 * Answer "no" when asked if any scripts should be run when a new IP is detected.
-* This script runs in the background and will update the NoIP.com hostname ''A'' records any time a change is detected in BirdNET-Pi's public IP address, which will ensure that all requests to your domain resolve to the BirdNET-Pi's current public IP address.
+* This script runs in the background and will update the NoIP.com hostname ''A'' record any time a change is detected in BirdNET-Pi's public IP address, which will ensure that all requests to your domain resolve to the BirdNET-Pi's current public IP address.
