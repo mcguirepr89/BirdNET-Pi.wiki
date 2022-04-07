@@ -1,6 +1,4 @@
-
-
-Anyone interested in sharing their BirdNET-Pi installation with friends, colleagues, and the whole rest of the world can use this as a reference for setting up their own previously-purchased custom domain name OR a new, totally free <em>host</em>name from [https://noip.com NoIP.com] to do just that!<br><br>
+Anyone interested in sharing their BirdNET-Pi installation with friends, colleagues, and the whole rest of the world can use this as a reference for setting up their own previously-purchased custom domain name OR a new, totally free <em>host</em>name from [https://noip.com NoIP.com] and [https://github.com/mcguirepr89/BirdNET-Pi/wiki/Sharing-Your-BirdNET-Pi/#Bonus a subdomain at birdnetpi.com] to do just that!<br><br>
 This guide has two sections: one for those who have a static public IP address, and one for the rest of us (i.e., you have a dynamic public IP address).
 
 __TOC__
