@@ -20,13 +20,8 @@ Unfortunately, there is a bug in the "File Manager" that does not properly uploa
 
 ### Linux and macOS users
 To restore a database from a backed-up `birds.db` database:
-**macOS**
 ```
-scp /Users/$USER/Downloads/birds.db pi@birdnetpi.local:/home/pi/BirdNET-Pi/scripts/birds.db
-```
-**Linux**
-```
-scp /home/$USER/Downloads/birds.db pi@birdnetpi.local:/home/pi/BirdNET-Pi/scripts/birds.db
+scp /$HOME/Downloads/birds.db pi@birdnetpi.local:/home/pi/BirdNET-Pi/scripts/birds.db
 ```
 
 ### Windows Users (sorry, no screenshots yet -- I don't have access to a Windows machine. If you do, and are willing to provide screenshots, please let me know and I will be grateful to add them here for other users.
