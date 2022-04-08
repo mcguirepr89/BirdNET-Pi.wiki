@@ -5,6 +5,7 @@ Before you get started you should have realistic expectations about how responsi
 ### What needs to change
 1. The RAM on the Pi0W2 is too small for our needs, so we're going to increase the swap size
 1. Things run a bit slower, so we're going to increase the default recording length from 15 seconds to 30 seconds
+
 (optional)
 1. If you want a smoother interface, you can disable any services you don't use, e.g., Live Audio Stream, Web Terminal, BirdNET Log (the "View Log" page), Streamlit Statistics (the "Species Stats" page), Chart Viewer (this creates the charts you see on the "Overview" and "Daily Charts" pages), Spectrogram Viewer (the "Spectrogram" page), or Pushed Notifications. You can easily disable these services as needed in "Tools" > "Services". Be sure to select "Disable" and not "Stop" to ensure the service is not started again on reboot.
 
