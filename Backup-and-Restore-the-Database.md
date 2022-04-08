@@ -24,7 +24,8 @@ To restore a database from a backed-up `birds.db` database:
 scp /$HOME/Downloads/birds.db pi@birdnetpi.local:/home/pi/BirdNET-Pi/scripts/birds.db
 ```
 
-### Windows Users (sorry, no screenshots yet -- I don't have access to a Windows machine. If you do, and are willing to provide screenshots, please let me know and I will be grateful to add them here for other users.
+### Windows Users 
+(Sorry, no screenshots yet -- I don't have access to a Windows machine. If you do, and are willing to provide screenshots, please let me know and I will be grateful to add them here for other users.
 - Download [WinSCP](https://winscp.net).
 - Connect to the BirdNET-Pi
 - Move the backed-up `birds.db` file so that it replaces the `birds.db` file on the BirdNET-Pi in `/home/pi/BirdNET-Pi/scripts/birds.db`. 
