@@ -1,3 +1,4 @@
+## Updates for the new RaspiOS image released 04/07/2022 coming soon.
 1. Open the Raspberry Pi Imager -- [(Get it for your OS here)](https://www.raspberrypi.com/software/)<br>
    <img src="https://raw.githubusercontent.com/mcguirepr89/BirdNET-Pi-assets/main/1.png" />
 1. Scroll to the bottom of "Choose OS" to "Use custom"<br>
