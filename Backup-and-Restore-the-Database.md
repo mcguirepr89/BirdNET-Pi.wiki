@@ -16,7 +16,7 @@ To download the database to your laptop, PC, smartphone, or tablet:
 
 # Restoring the database
 
-Unfortunately, there is a bug in the "File Manager" that does not properly upload files. The current solution is to either use the command line (Linux and macOS users) or WinSCP (Windows users).
+Unfortunately, there is a bug in the "File Manager" that does not properly upload files. The current solution is to either use the command line (Linux and macOS users) or WinSCP (Windows users).**Update: I found the bug and will have this fixed soon!**
 
 ### Linux and macOS users
 To restore a database from a backed-up `birds.db` database:
