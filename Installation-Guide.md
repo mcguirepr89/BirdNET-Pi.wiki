@@ -1,63 +1,83 @@
-## Updates for the new RaspiOS image released 04/07/2022 coming soon.
-1. Open the Raspberry Pi Imager -- [(Get it for your OS here)](https://www.raspberrypi.com/software/)<br>
-   <img src="https://raw.githubusercontent.com/mcguirepr89/BirdNET-Pi-assets/main/1.png" />
-1. Scroll to the bottom of "Choose OS" to "Use custom"<br>
-   <img src="https://raw.githubusercontent.com/mcguirepr89/BirdNET-Pi-assets/main/2.png" />
-1. Select your RaspiOS-ARM64 image<br>
-   <img src="https://raw.githubusercontent.com/mcguirepr89/BirdNET-Pi-assets/main/3.png" />
-1. Press Ctrl+Shift+X to open the Advanced Configuration menu<br>
-   Check the "Enable SSH" and "Use password authentication" options and fill in a password to use to protect the installation<br>
-   <img src="https://raw.githubusercontent.com/mcguirepr89/BirdNET-Pi-assets/main/4.png" />
-1. Scroll down a bit an check the box to "Configure wifi"<br>
-   Put the name of your WiFi network as "SSID" with its password below.<br>
+1. Open the Raspberry Pi Imager and click "CHOOSE OS" to select the operating system BirdNET-Pi will use<br>
+   <img src="https://raw.githubusercontent.com/mcguirepr89/BirdNET-Pi-assets/main/1.png" /><br>
+1. Click "**Raspberry Pi OS (other)** Other Raspberry Pi OS based images"<br> 
+   <img src="https://raw.githubusercontent.com/mcguirepr89/BirdNET-Pi-assets/main/2.png" /><br>
+1. Scroll down the list and select "**Raspberry Pi OS Lite (64-bit)**"<br>
+   <img src="https://raw.githubusercontent.com/mcguirepr89/BirdNET-Pi-assets/main/3.png" /><br>
+1. Next, click "CHOOSE STORAGE" to select the SD card the BirdNET-Pi will use<br>
+   <img src="https://raw.githubusercontent.com/mcguirepr89/BirdNET-Pi-assets/main/4.png" /><br>
+1. Choose the SD to which we will write the RaspiOS-Lite (64-bit) operating system<br>
    <img src="https://raw.githubusercontent.com/mcguirepr89/BirdNET-Pi-assets/main/5.png" /><br>
-   **BE SURE TO SET YOUR WIFI COUNTRY!!**
-1. Set your locale settings: Time Zone and Keyboard layout<br>
+1. Now, click the gear icon in the bottom right to open the "**Advanced options**" menu<br>
    <img src="https://raw.githubusercontent.com/mcguirepr89/BirdNET-Pi-assets/main/6.png" /><br>
-   **BE SURE TO SAVE**
-1. Choose the appropriate storage device to flash the image (your SD card)<br>
-   <img src="https://raw.githubusercontent.com/mcguirepr89/BirdNET-Pi-assets/main/7.png" />
-1. Finally, select "WRITE" and ensure the system you mean to perform this operation. <br>
+1. Set the hostname you would like this BirdNET-Pi to use to be reached. For example,<br>
+   to have multiple BirdNET-Pis on the same network, you might want to give them each a different<br>
+   hostname. In this example, the installation will be reachable at "http://birdnetpi1.local",<br>
+   since that is the hostname that is set during this step. Keeping this unset (using the default<br>
+   `raspberrypi` hostname), the installation will default to being reachable at "http://birdnetpi.local".<br>
+   You should also "Enable SSH" and select to "Use password authentication"
+   <img src="https://raw.githubusercontent.com/mcguirepr89/BirdNET-Pi-assets/main/7.png" /><br>
+1. When you scroll down, you will set the option to "Set username and password." This example creates<br>
+   a new user called `birder`. You will also configure the system's connection to your WiFi by<br>
+   entering the network's name (**SSID**) and the password used to connect to that WiFi.<br>
    <img src="https://raw.githubusercontent.com/mcguirepr89/BirdNET-Pi-assets/main/8.png" /><br>
-   Enter your administrative password when prompted.<br>
-1. Raspberry Pi Imager will write the image to the SD card with your settings.<br>
+1. Adjust the locale settings for your **Time zone** and **Keyboard layout**<br>
    <img src="https://raw.githubusercontent.com/mcguirepr89/BirdNET-Pi-assets/main/9.png" /><br>
+1. Finally, you can save the settings and click "WRITE" to write the image to the SD card<br>
+   Select "YES" and enter allow your host system (the computer you're on now) to write the SD card.<br>
    <img src="https://raw.githubusercontent.com/mcguirepr89/BirdNET-Pi-assets/main/10.png" /><br>
-   <img src="https://raw.githubusercontent.com/mcguirepr89/BirdNET-Pi-assets/main/11.png" />
-1. When the Raspberry Pi Imager is finished writing to the SD card, go ahead and insert the SD card into the Raspberry Pi and boot up. Allow 3-5 minutes before proceeding to the next step.
-1. Next, you will need a terminal emulator with SSH support to connect to the Raspberry Pi via SSH using the password set in step #5.<br>
-   MacOS and Linux users already have built-in terminals, but Windows users will need to install a terminal emulator.<br> 
-   PuTTY is the most highly recommended and well documented for Windows.<br>
-   [(Download here)](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html)<br>
-1. Using the terminal emulator, first try to connect to the Raspberry Pi using its self-assigned hostname, 'raspberrypi.local'.<br> 
-   PuTTY users will need to be sure they are connecting to port 22 and using the 'pi' user to connect.<br> (Please excuse the misspelled demo hostname!)
+1. Wait while the image is written to the card and the checksums verified<br>
+   <img src="https://raw.githubusercontent.com/mcguirepr89/BirdNET-Pi-assets/main/11.png" /><br>
    <img src="https://raw.githubusercontent.com/mcguirepr89/BirdNET-Pi-assets/main/12.png" /><br>
-   The first time you connect, you need to exchange public keys with the Pi. Just type 'yes' to do so.<br>
    <img src="https://raw.githubusercontent.com/mcguirepr89/BirdNET-Pi-assets/main/13.png" /><br>
-   Then enter the SSH password to log in.<br>
    <img src="https://raw.githubusercontent.com/mcguirepr89/BirdNET-Pi-assets/main/14.png" /><br>
    <img src="https://raw.githubusercontent.com/mcguirepr89/BirdNET-Pi-assets/main/15.png" /><br>
-   If you have trouble connecting to the Pi through its hostname, find out what IP address it was<br>
-   issued from the router and use that IP address as the "host" for the SSH connection.
-1. Once connected to the Raspberry Pi, paste the installation one-liner into the terminal and press "Enter"<br>
-   (Please excuse the out-dated installation one-liner in the photo. Use the installation one-liner from this guide, NOT from the photo below.)<br>
+1. When the SD card is ready, you'll be notified that is ok to remove it from your computer<br>
+   <img src="https://raw.githubusercontent.com/mcguirepr89/BirdNET-Pi-assets/main/16.png" /><br>
+1. At this point, you will put the SD card into the Raspberry Pi and will allow it a few minutes to<br>
+   boot up. After a few minutes, you can move on to the next step.<br>
+1. Using a terminal emulator of your choosing (macOS and Linux users can use the terminals that<br>
+   come with the OS -- Windows users can use PowerShell or PuTTY).
+   <img src="https://raw.githubusercontent.com/mcguirepr89/BirdNET-Pi-assets/main/17.png" /><br>
+1. Use the username and hostname from step **8** to SSH into the Raspberry Pi<br>
+   In this example, we created the `birder` user on the `birdnetpi1.local` host, so the command would be<br>
+   `ssh birder@birdnetpi1.local`<br>
+   <img src="https://raw.githubusercontent.com/mcguirepr89/BirdNET-Pi-assets/main/18.png" /><br>
+1. When warned that you are connecting to a new machine, type `yes` to proceed<br>
+   <img src="https://raw.githubusercontent.com/mcguirepr89/BirdNET-Pi-assets/main/19.png" /><br>
+   <img src="https://raw.githubusercontent.com/mcguirepr89/BirdNET-Pi-assets/main/20.png" /><br>
+1. You will be prompted for the password that you set in step **8**<br>
+   <img src="https://raw.githubusercontent.com/mcguirepr89/BirdNET-Pi-assets/main/21.png" /><br>
+1. After entering the password for your user, you will be able to begin the installation!<br>
+   <img src="https://raw.githubusercontent.com/mcguirepr89/BirdNET-Pi-assets/main/22.png" /><br>
+1. Copy and paste the command below into the terminal and press "Enter"<br>
+   Note: Ctrl+Shift+V will often paste in Terminals -- in PuTTY, right-click to paste<br>
    ```
    curl -s https://raw.githubusercontent.com/mcguirepr89/BirdNET-Pi/main/newinstaller.sh | bash
    ```
-   <img src="https://raw.githubusercontent.com/mcguirepr89/BirdNET-Pi-assets/main/16.png" /><br>
-1. Let the installation run (it may take a little while)
-1. When the installation is complete, the Raspberry Pi (now a BirdNET-Pi) will reboot. After it reboots, the last thing to do is ensure that the Latitude and Longitude are correct for the installation.<br>
-   Go to http://birdnetpi.local<br>
-   <img src="https://raw.githubusercontent.com/mcguirepr89/BirdNET-Pi-assets/main/17.png" /><br>
-   Then click the "System" > "Tools" link among those found on the left side of the web page.<br>
-   <img src="https://raw.githubusercontent.com/mcguirepr89/BirdNET-Pi-assets/main/18.png" /><br>
-   Then select "Settings" and you should see some of the most basic settings for the system.
-   <img src="https://raw.githubusercontent.com/mcguirepr89/BirdNET-Pi-assets/main/19.png" /><br>
-   If the network-guessed Latitude and Longitude you see therein look good, your installation is complete!<br>
-   If they need to be adjusted, change them to meet your needs and then click "Update Settings"
-   <img src="https://raw.githubusercontent.com/mcguirepr89/BirdNET-Pi-assets/main/20.png" />
+   <img src="https://raw.githubusercontent.com/mcguirepr89/BirdNET-Pi-assets/main/23.png" /><br>
+1. Then, then installation will run, and may take a little while, just be patient.<br>
+   <img src="https://raw.githubusercontent.com/mcguirepr89/BirdNET-Pi-assets/main/24.gif" /><br>
+1. When the installation is finished, the system will automatically reboot. When it is booted back up,<br>
+   you will be able to reach your BirdNET-Pi using the hostname you set in step **8**. In this<br>
+   installation example, it is http://birdnetpi1.local. The default (if you did not set a specific hostname<br>
+   in step **8**) will be http://birdnetpi.local.<br>
+   Note: Don't worry that things look weird at first, the system is just hungry for data.<br>
+   <img src="https://raw.githubusercontent.com/mcguirepr89/BirdNET-Pi-assets/main/25.png" /><br>
+1. To finalize your installation, you'll want to double-check the Latitude and Longitude that were<br>
+   auto-discovered during installation to be sure that they represent the location you will be using.<br>
+   To do this, click "Tools" in the top right corner.
+   <img src="https://raw.githubusercontent.com/mcguirepr89/BirdNET-Pi-assets/main/26.png" /><br>
+1. You will be prompted for a username and password to reach the "Tools" page. The default username<br>
+   is **birdnet** and, by default, there is no password, so leave that empty.<br>
+   <img src="https://raw.githubusercontent.com/mcguirepr89/BirdNET-Pi-assets/main/27.png" /><br>
+1. On the "Tools" page, click the "Settings" button on the far left.<br>
+   <img src="https://raw.githubusercontent.com/mcguirepr89/BirdNET-Pi-assets/main/28.png" /><br>
+1. Adjust your Latitude and Longitude if you need to. Click "Update Settings" when those values are<br>
+   accurate. You can also request a BirdWeather ID from here, and can check out the "Advanced Settings"<br>
+   in case there are other settings you are interested in adjusting.
+   <img src="https://raw.githubusercontent.com/mcguirepr89/BirdNET-Pi-assets/main/29.png" /><br>
 
-That's it!! The installation is now complete and your system should be working. Use the "System" > "Tools" > "Settings" and "Advanced Settings" anytime you need to adjust the settings for your system.
 
-Happy birding!
 
+HAPPY BIRDING!!!
