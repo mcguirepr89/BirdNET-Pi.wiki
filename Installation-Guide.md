@@ -62,6 +62,7 @@
    you will be able to reach your BirdNET-Pi using the hostname you set in step **8**. In this<br>
    installation example, it is http://birdnetpi1.local. The default (if you did not set a specific hostname<br>
    in step **8**) will be http://birdnetpi.local.<br>
+   _Note: If you'd like to reach your installation via the IP address and not the hostname, please follow the steps here: https://github.com/mcguirepr89/BirdNET-Pi/issues/238#issuecomment-1115968977<br>_
    Note: Don't worry that things look weird at first, the system is just hungry for data.<br>
    <img src="https://raw.githubusercontent.com/mcguirepr89/BirdNET-Pi-assets/main/25.png" /><br>
 1. To finalize your installation, you'll want to double-check the Latitude and Longitude that were<br>
