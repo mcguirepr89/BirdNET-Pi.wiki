@@ -6,7 +6,7 @@
    <img src="https://raw.githubusercontent.com/mcguirepr89/BirdNET-Pi-assets/main/3.png" /><br>
 1. Next, click "CHOOSE STORAGE" to select the SD card the BirdNET-Pi will use<br>
    <img src="https://raw.githubusercontent.com/mcguirepr89/BirdNET-Pi-assets/main/4.png" /><br>
-1. Choose the SD to which we will write the RaspiOS-Lite (64-bit) operating system<br>
+1. Choose the SD card onto which we will write the RaspiOS-Lite (64-bit) operating system<br>
    <img src="https://raw.githubusercontent.com/mcguirepr89/BirdNET-Pi-assets/main/5.png" /><br>
 1. Now, click the gear icon in the bottom right to open the "**Advanced options**" menu<br>
    <img src="https://raw.githubusercontent.com/mcguirepr89/BirdNET-Pi-assets/main/6.png" /><br>
@@ -24,7 +24,7 @@
 1. Adjust the locale settings for your **Time zone** and **Keyboard layout**<br>
    <img src="https://raw.githubusercontent.com/mcguirepr89/BirdNET-Pi-assets/main/9.png" /><br>
 1. Finally, you can save the settings and click "WRITE" to write the image to the SD card<br>
-   Select "YES" and enter allow your host system (the computer you're on now) to write the SD card.<br>
+   Select "YES" and enter to allow your host system (the computer you're on now) to write the SD card.<br>
    <img src="https://raw.githubusercontent.com/mcguirepr89/BirdNET-Pi-assets/main/10.png" /><br>
 1. Wait while the image is written to the card and the checksums verified<br>
    <img src="https://raw.githubusercontent.com/mcguirepr89/BirdNET-Pi-assets/main/11.png" /><br>
@@ -56,7 +56,7 @@
    curl -s https://raw.githubusercontent.com/mcguirepr89/BirdNET-Pi/main/newinstaller.sh | bash
    ```
    <img src="https://raw.githubusercontent.com/mcguirepr89/BirdNET-Pi-assets/main/23.png" /><br>
-1. Then, then installation will run, and may take a little while, just be patient.<br>
+1. Then, the installation will run and may take a little while, so just be patient.<br>
    <img src="https://raw.githubusercontent.com/mcguirepr89/BirdNET-Pi-assets/main/24.gif" /><br>
 1. When the installation is finished, the system will automatically reboot. When it is booted back up,<br>
    you will be able to reach your BirdNET-Pi using the hostname you set in step **8**. In this<br>
