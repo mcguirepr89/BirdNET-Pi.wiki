@@ -1,3 +1,5 @@
+## WORK IN PROGRESS, not yet ready 
+
 this will be filled in the next weeks ;-)
 
 1. Ready-to-use options
