@@ -4,6 +4,13 @@ this will be filled in the next weeks ;-)
 2. DIY: microphone capsules to use
 3. DIY cable and plug soldering
 
+For a low noise system, you have to take good care of three things:
+
+* use three-wire-cable: cable with shielding and TWO wires inside the shield (for STEREO use four-wire-cable: cable with shielding and THREE wires inside the shield)
+* be sure you use the right 3.5mm plug for your USB audio sound card (TRS or TRRS, see figure below)
+* use a 3.5mm audio plug that you can directly solder wires onto. Do not use ready-made-cables with a presoldered plug (with these cables you will not achieve lowest noise and with these cables you cannot use the connections in the figure below)
+* 
+
 There are two different standards for 3.5mm audio plugs, TRS and TRRS (see the figure).
 You should use the plug standard which matches your soundcard. If your soundcard has a TRS input, use the TRS plug. If your soundcard has a TRRS input, use the TRRS input. Most of the soundcards on the market are MONO input, so use the MONO option depicted in the figure for your mic cable connection. 
 
