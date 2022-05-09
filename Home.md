@@ -4,6 +4,7 @@ Welcome to the Wiki for BirdNET-Pi! I hope for this to be a resource for Raspber
 - **[Installation Guide](https://github.com/mcguirepr89/BirdNET-Pi/wiki/Installation-Guide)**
   - **[Rasberry Pi 0W2 Installation Guide](https://github.com/mcguirepr89/BirdNET-Pi/wiki/RPi0W2%20Installation%20Guide)**
 - **[Adjusting your sound card](https://github.com/mcguirepr89/BirdNET-Pi/wiki/Adjusting-your-sound-card)**
+- **[Microphones and USB soundcards for BirdNET-Pi](https://github.com/mcguirepr89/BirdNET-Pi/wiki/Microphones-and-USB-audio-sound-cards-for-BirdNET-Pi)**
 - **[Sharing Guide](https://github.com/mcguirepr89/BirdNET-Pi/wiki/Sharing-Your-BirdNET-Pi)**
 - **[Backup and Restore the Database](https://github.com/mcguirepr89/BirdNET-Pi/wiki/Backup-and-Restore-the-Database)**
 - **[DIY Stereo Recording System](https://github.com/DD4WH/SASS/wiki/Stereo--(Mono)-recording-low-noise-low-cost-system)**
