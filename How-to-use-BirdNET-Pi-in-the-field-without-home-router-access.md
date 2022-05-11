@@ -7,7 +7,7 @@ The principles to do this were described in this thread, but in order to be able
 
 From now on, every step can/should be executed in-the-field (without access to your home Wifi router)
 
-* configure mobile hotspot on your smartphone/tablet to use exactly the same SSID and password as your home Wifi router (brilliant idea by davidmam) #119
+* configure mobile hotspot on your smartphone/tablet to use exactly the same SSID and password as your home Wifi router (brilliant idea by davidmam) [#119](https://github.com/mcguirepr89/BirdNET-Pi/discussions/119#discussioncomment-2128872)
 * switch on hotspot of your smartphone
 * BirdNET-Pi should now connect automagically to your smartphone and should be visible as a device in the mobile hotspot settings menu
 * for iOS users, it might already work at this point by using birdnetpi.local in the Safari browser. 
