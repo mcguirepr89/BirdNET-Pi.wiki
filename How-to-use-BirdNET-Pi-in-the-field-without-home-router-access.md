@@ -1,6 +1,6 @@
-My plan is to go into the field for a week and take a BirdNET-Pi with me without any Wifi access.
+My plan is to go into the field for a week and take a BirdNET-Pi with me without any Wifi access. I would like the BirdNET-Pi to listen to birds, record them and analyze the recordings. I would like to have access to the BirdNET-Pi via my smartphone, but I would not like to take a router or any other hardware with me.
 
-The principles to do this were described in this thread, but in order to be able to find it easier, I include a step-by-step workflow here:
+The principles to do this were described in this thread [HERE](https://github.com/mcguirepr89/BirdNET-Pi/discussions/119), but in order to be able to find it easier, I include a step-by-step workflow here:
 
 * etch the usual 64-bit LiteOS on an SD card using Raspberry Pi Imager and using your home Wifi connection SSID and password
 * connect to BirdNET-Pi on your home Wifi and use the one-line-installer to install BirdNET-Pi
