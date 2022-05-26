@@ -35,5 +35,5 @@ Definitely [check out the project](https://birdnet.cornell.edu)!
 * [IceCast2](https://icecast.org/) Live audio stream
 * [Adminer database maintenance](https://www.adminer.org/)
 * Integrated [phpSysInfo](https://github.com/phpsysinfo/phpsysinfo)
-* New species mobile notifications from [Pushed.co](https://pushed.co/quick-start-guide) (for iOS users only)
+* [Apprise Notifications](https://github.com/caronc/apprise) supporting 70+ different notification platforms
 * Localization supported
