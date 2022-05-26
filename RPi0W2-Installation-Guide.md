@@ -17,10 +17,11 @@ Before you get started you should have realistic expectations about how responsi
 
 1. Next, go to "Tools" > "Settings" > "Advanced Settings" to adjust the "Recording Length" up to 30 seconds. Don't forget to "Update Settings."
 
-1. Finally, go to "Tools" > "Web Terminal" and type or paste the following, which will adjust the default swap size for the installation to mitigate the RPi0W2's RAM constraints:
+1. Finally, go to "Tools" > "Web Terminal" and type or paste the following, which will adjust the default swap size for the installation to mitigate the RPi0W2's RAM constraints and put a line in `rc.local` disabling the WiFi PowerSave mode on each boot to keep the installation reachable:
    ```
    sudo sed -i 's/CONF_SWAPSIZE=100/CONF_SWAPSIZE=2048/g' /etc/dphys-swapfile &&
    sudo sed -i 's/#CONF_MAXSWAP=2048/CONF_MAXSWAP=4096/g' /etc/dphys-swapfile &&
+   sudo -i sed '/^exit 0/i sudo iw wlan0 set power_save off' /etc/rc.local &&
    sudo reboot
    ```
 
