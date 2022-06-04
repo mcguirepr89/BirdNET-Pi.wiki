@@ -12,7 +12,7 @@ Before you get started you should have realistic expectations about how responsi
 
 
 ### How to install on the Raspberry Pi 0 W 2
-1. Type or paste the following into the SSH terminal when you first connect to the Raspberry Pi (before you have installed BirdNET-Pi)These commands will adjust the default swap size for the installation to mitigate the RPi0W2's RAM constraints and will put a line in `rc.local` disabling the WiFi `power_save` mode on each boot to keep the installation reachable:
+1. Type or paste the following into the SSH terminal when you first connect to the Raspberry Pi (before you have installed BirdNET-Pi). These commands will adjust the default swap size for the installation to mitigate the RPi0W2's RAM constraints and will put a line in `rc.local` disabling the WiFi `power_save` mode on each boot to keep the installation reachable:
    ```
    sudo sed -i 's/CONF_SWAPSIZE=100/CONF_SWAPSIZE=2048/g' /etc/dphys-swapfile &&
    sudo sed -i 's/#CONF_MAXSWAP=2048/CONF_MAXSWAP=4096/g' /etc/dphys-swapfile &&
