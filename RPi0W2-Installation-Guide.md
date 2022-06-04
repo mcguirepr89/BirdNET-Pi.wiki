@@ -12,19 +12,16 @@ Before you get started you should have realistic expectations about how responsi
 
 
 ### How to install on the Raspberry Pi 0 W 2
-1. Follow the standard [installation guide](https://github.com/mcguirepr89/BirdNET-Pi/wiki/Installation-Guide)
-
-1. Once the installation is complete, go to the web interface's "Tools" > "Services" page and click "Stop Core Services" to temporarily discontinue the system's services. (The default username to access the "Tools" page is `birdnet` and by default there is no password, so leave that empty.)
-
-1. Next, go to "Tools" > "Settings" > "Advanced Settings" to adjust the "Recording Length" up to 30 seconds. Don't forget to "Update Settings."
-
-1. Finally, go to "Tools" > "Web Terminal" and type or paste the following, which will adjust the default swap size for the installation to mitigate the RPi0W2's RAM constraints and put a line in `rc.local` disabling the WiFi PowerSave mode on each boot to keep the installation reachable:
+1. Type or paste the following into the SSH terminal when you first connect to the Raspberry Pi (before you have installed BirdNET-Pi)These commands will adjust the default swap size for the installation to mitigate the RPi0W2's RAM constraints and will put a line in `rc.local` disabling the WiFi `power_save` mode on each boot to keep the installation reachable:
    ```
    sudo sed -i 's/CONF_SWAPSIZE=100/CONF_SWAPSIZE=2048/g' /etc/dphys-swapfile &&
    sudo sed -i 's/#CONF_MAXSWAP=2048/CONF_MAXSWAP=4096/g' /etc/dphys-swapfile &&
    sudo -i sed '/^exit 0/i sudo iw wlan0 set power_save off' /etc/rc.local &&
    sudo reboot
    ```
+1. When the system comes back up after the reboot, follow the standard [installation guide](https://github.com/mcguirepr89/BirdNET-Pi/wiki/Installation-Guide)
+
+1. Finally, when the installation is complete and the system has come back up after its last reboot, go to "Tools" > "Settings" > "Advanced Settings" to adjust the "Recording Length" up to 30 seconds. Don't forget to "Update Settings."
 
 That is it! When the system comes back up you will have a fully functioning (albeit a little slower) BirdNET-Pi.
 
