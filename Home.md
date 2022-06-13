@@ -25,7 +25,7 @@ Definitely [check out the project](https://birdnet.cornell.edu)!
 ## Features
 * 24/7 recording and BirdNET-Lite analysis
 * [BirdWeather](https://app.birdweather.com) integration (you will need to be issued a BirdWeather ID -- for now, request that from [@timsterc here](https://github.com/mcguirepr89/BirdNET-Pi/discussions/82))
-* Web interface access to all data and logs
+* [Caddy](https://caddyserver.com) web interface access to all data and logs
 * [GoTTY](https://github.com/yudai/gotty) Web Terminal
 * [Tiny File Manager](https://tinyfilemanager.github.io/)
 * FTP server included
