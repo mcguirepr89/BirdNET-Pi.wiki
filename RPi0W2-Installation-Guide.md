@@ -1,6 +1,6 @@
 # BirdNET-Pi on a Raspberry Pi 0W2
 
-Before you get started you should have realistic expectations about how responsive BirdNET-Pi will be on this modest hardware. You are welcome to take a look at [my example BirdNET-Pi0W2 installation](https://pi0w2.birdnetpi.com) to get an idea of how things should run for you.
+Before you get started you should have realistic expectations about how responsive BirdNET-Pi will be on this modest hardware. You are welcome to take a look at [an example BirdNET-Pi0W2 installation](https://pi0w2joburg.birdnetpi.com) to get an idea of how things should run for you.
 
 ### What needs to change
 1. The RAM on the Pi0W2 is too small for our needs, so we're going to increase the swap size
