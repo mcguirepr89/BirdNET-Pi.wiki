@@ -58,7 +58,7 @@ If you have a static IP address, this will be easy for you. There are basically 
 ===== Change your BirdNET-Pi Advanced Settings =====
 * Using the web interface, go to "Tools" > "Settings" > "Advanced Settings"
 * Input a '''''Webpage''''' password under "BirdNET-Pi Password"
-* Input your domain in the '''''BirdNET-Pi URL''''' under "Custom URL"
+* Input your domain in the '''''BirdNET-Pi URL''''' under "Custom URL" (NO TRAILING SLASHES)
 * Click "Update Settings" and wait about 20 seconds and then go to your domain's URL.
 
 ==== [[Sharing-Your-BirdNET-Pi#I_do_not_own_a_domain|I do not own a domain]] ====
@@ -121,7 +121,7 @@ when IP changes  || birdnetpi.ddns.net              | ISP or LTE carrier
 ===== Change your BirdNET-Pi Advanced Settings =====
 * Using the web interface, go to "Tools" > "Settings" > "Advanced Settings"
 * Input a '''''Webpage''''' password under "BirdNET-Pi Password"
-* Input your domain in the '''''BirdNET-Pi URL''''' under "Custom URL"
+* Input your domain in the '''''BirdNET-Pi URL''''' under "Custom URL" (NO TRAILING SLASHES)
 * Click "Update Settings" and wait about 20 seconds and then go to your domain's URL.
 
 ===== Install the NoIP DUC =====
@@ -144,7 +144,7 @@ when IP changes  || birdnetpi.ddns.net              | ISP or LTE carrier
 ===== Change your BirdNET-Pi Advanced Settings =====
 * Using the web interface, go to "Tools" > "Settings" > "Advanced Settings"
 * Input a '''''Webpage''''' password under "BirdNET-Pi Password"
-* Input your NoIP hostname in the '''''BirdNET-Pi URL''''' under "Custom URL"
+* Input your NoIP hostname in the '''''BirdNET-Pi URL''''' under "Custom URL" (NO TRAILING SLASHES)
 * Click "Update Settings" and wait about 20 seconds and then go to your domain's URL.
 
 ===== Install the NoIP DUC =====
