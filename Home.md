@@ -30,6 +30,7 @@ Definitely [check out the project](https://birdnet.cornell.edu)!
 * [Tiny File Manager](https://tinyfilemanager.github.io/)
 * FTP server included
 * Automatic extraction of detected data (creating audio clips of detected bird sounds)
+* Automatic disk space management, where old audio files are periodically purged
 * Spectrograms available for all extractions
 * SQLite integration
 * [IceCast2](https://icecast.org/) Live audio stream
