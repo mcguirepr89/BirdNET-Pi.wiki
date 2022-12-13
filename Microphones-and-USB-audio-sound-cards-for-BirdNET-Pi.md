@@ -21,3 +21,5 @@ STEREO TRS
 
 This soundcard [HERE](https://www.ugreen.com/products/usb-audio-adapter-with-3-5mm-2rca) has a TRS STEREO input, so for this specific soundcard, use the STEREO TRS option. [The specs in the description say "Mono mic input": Nonetheless my sound cards of this type are able to record in Stereo via the TRS plug. I do not know whether the product was changed in the last months . . . !? This STEREO recording was made with the same soundcard via the TRS input: [HERE](https://github.com/DD4WH/SASS/blob/main/Waldkauz_Dresdner%20Heide_2021_09_03.mp3)]
 
+A perfect and felxible solution is to use the Rode AI-micro which has the possibility of using two mono TRS inputs or a Stereo TRS input.
+
