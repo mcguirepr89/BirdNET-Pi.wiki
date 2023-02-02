@@ -49,9 +49,12 @@ Have a look at figure 1 of that paper. It shows that BirdNET-Analyzer performs b
 As discussed in the last section, BirdNET-Analyzer and BirdNET-Lite do behave differently for different species, so it is not easy to give a general recommendation. However, BirdNET-Analyzer works in a different way internally. It creates a species list based on your lat and lon coordinates. The basis are eBird distribution data. The parameter „Species Occurence Frequency Threshold“ in the Settings can be set for a larger species list (lower value = lower probability threshold of this species to occur in your region) or a smaller regional species set (higher value = higher probability threshold of the species to occur in your region).
 Finally, that regional species list is used in „post-processing“ and filters your classification results using this list, giving you only those species that are highly likely to occur in your region according to eBird distribution data. Of course, this prevents from identifying an unusual species that would normally not occur in your region. 
 BirdNET-Lite also has this kind of filtering, but works differently internally and you cannot tune the regional threshold parameter. 
-In summary, from my understanding and experience with the two models, I would recommend the following:
-•	Use BirdNET-Analyzer, if you want your BirdNET-Pi to be as specific as possible (higher specificity == higher True Positive Rate) and you want to eliminate False Positives as much as you can (adjust this with the „Species Occurence Frequency Threshold“ in the Settings)
-•	Use BirdNET-Lite model, if you want your BirdNET-Pi to be more sensitive for uncommon species, but at the same time you accept many more False Positives (higher sensitivity == lower False Negative Rate). If you are outside North America and outside Europe, you probably have no choice, but you have to use BirdNET-Lite, because it has twice as much species covered!
+
+**_In summary, from my understanding and experience with the two models, I would recommend the following:_**
+
+* Use BirdNET-Analyzer, if you want your BirdNET-Pi to be as specific as possible (higher specificity == higher True Positive Rate) and you want to eliminate False Positives as much as you can (adjust this with the „Species Occurence Frequency Threshold“ in the Settings)
+* Use BirdNET-Lite model, if you want your BirdNET-Pi to be more sensitive for uncommon species, but at the same time you accept many more False Positives (higher sensitivity == lower False Negative Rate). If you are outside North America and outside Europe, you probably have no choice, but you have to use BirdNET-Lite, because it has twice as much species covered!
+
 So, it is up to you to choose which model you would like to use. In both models, you should adjust the model for your needs with the Settings of „Sigmoid Sensitivity“ (higher value == higher sensitivity == lower number of False Negative, but higher number of False Positives) and „Minimum Confidence“ (higher value == higher specificity == lower number of False Positives, but higher number of False Negatives). 
 
 
