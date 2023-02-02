@@ -14,16 +14,14 @@ _**BirdNET-Lite:**_
 _**BirdNET-Analyzer:**_
 
 * Different models available, the largest and latest model v2.2 covers about 3,300 bird species
-
 * https://github.com/kahst/BirdNET-Analyzer
-
 * This repo is still actively maintained and the models are in active development. However, not every recently issued model is necessarily better than older models. Their performance has to be rigorously tested
 
 ### 3.	What are False Positives and what are False Negatives ? What is model sensitivity and model specificity ?
-False Positive: The model says the bird is there, but it is not present in the recording
-False Negative: the model says the bird is not there, but actually it is really audible in the recording
-A model with high sensitivity can detect very faint/silent bird sounds. Thus, it will not miss many sounds by a specific bird. However, because it is so sensitive, many of the detections will be False detections == False Positives.
-A model with high specificity will be very reliable, thus if a bird species is detected, that detection is often correct. However, the model will probably miss many bird sounds that are silent / faint (False Negatives), because these sounds cannot be detected with a high reliability. Thus, a model with a high specificity usually misses many bird sounds, thus has a high False Negative Rate.
+* False Positive: The model says the bird is there, but it is not present in the recording
+* False Negative: the model says the bird is not there, but actually it is really audible in the recording
+* A model with high sensitivity can detect very faint/silent bird sounds. Thus, it will not miss many sounds by a specific bird. However, because it is so sensitive, many of the detections will be False detections == False Positives.
+* A model with high specificity will be very reliable, thus if a bird species is detected, that detection is often correct. However, the model will probably miss many bird sounds that are silent / faint (False Negatives), because these sounds cannot be detected with a high reliability. Thus, a model with a high specificity usually misses many bird sounds, thus has a high False Negative Rate.
 
 ### 4. How reliable are the bird identifications by BirdNET-Pi ?
 
