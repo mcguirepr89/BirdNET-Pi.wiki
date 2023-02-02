@@ -8,9 +8,7 @@ BirdNET (the neural network trained with several hundred thousands bird call rec
 _**BirdNET-Lite:**_
 
 * One single model available with „global“ coverage of bird species, more than 6,000 bird species covered
-
 * https://github.com/kahst/BirdNET-Lite
-
 * On the github page there is a statement „This repository is deprecated“, because the repo is not maintained actively any more by the developer Stefan Kahl. However the MODEL is NOT „deprecated“, it´s pretty good and is one of the best bird classifiers available (see section: performance of models)
 
 _**BirdNET-Analyzer:**_
