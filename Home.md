@@ -9,6 +9,7 @@ Welcome to the Wiki for BirdNET-Pi! I hope for this to be a resource for Raspber
 - **[How to use BirdNET-Pi in the field without home router access](https://github.com/mcguirepr89/BirdNET-Pi/wiki/How-to-use-BirdNET-Pi-in-the-field-without-home-router-access)**
 - **[Backup and Restore the Database](https://github.com/mcguirepr89/BirdNET-Pi/wiki/Backup-and-Restore-the-Database)**
 - **[DIY Stereo Recording System](https://github.com/DD4WH/SASS/wiki/Stereo--(Mono)-recording-low-noise-low-cost-system)**
+- **[How to set Sensitivity & Specificity of your BirdNET-Pi](https://github.com/mcguirepr89/BirdNET-Pi/wiki/BirdNET-Pi:-some-theory-on-classification-&-some-practical-hints)**
 
 ## What is BirdNET-Pi?
 One-liner: _BirdNET-Pi is a small computer that hangs out in your backyard and listens to the birds._
