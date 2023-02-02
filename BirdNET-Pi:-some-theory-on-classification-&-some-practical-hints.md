@@ -7,19 +7,19 @@ BirdNET (the neural network trained with several hundred thousands bird call rec
 
 _**BirdNET-Lite:**_
 
-•	One single model available with „global“ coverage of bird species, more than 6,000 bird species covered
+* One single model available with „global“ coverage of bird species, more than 6,000 bird species covered
 
-•	https://github.com/kahst/BirdNET-Lite
+* https://github.com/kahst/BirdNET-Lite
 
-•	On the github page there is a statement „This repository is deprecated“, because the repo is not maintained actively any more by the developer Stefan Kahl. However the MODEL is NOT „deprecated“, it´s pretty good and is one of the best bird classifiers available (see section: performance of models)
+* On the github page there is a statement „This repository is deprecated“, because the repo is not maintained actively any more by the developer Stefan Kahl. However the MODEL is NOT „deprecated“, it´s pretty good and is one of the best bird classifiers available (see section: performance of models)
 
 _**BirdNET-Analyzer:**_
 
-•	Different models available, the largest and latest model v2.2 covers about 3,300 bird species
+* Different models available, the largest and latest model v2.2 covers about 3,300 bird species
 
-•	https://github.com/kahst/BirdNET-Analyzer
+* https://github.com/kahst/BirdNET-Analyzer
 
-•	This repo is still actively maintained and the models are in active development. However, not every recently issued model is necessarily better than older models. Their performance has to be rigorously tested
+* This repo is still actively maintained and the models are in active development. However, not every recently issued model is necessarily better than older models. Their performance has to be rigorously tested
 
 ### 3.	What are False Positives and what are False Negatives ? What is model sensitivity and model specificity ?
 False Positive: The model says the bird is there, but it is not present in the recording
