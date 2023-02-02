@@ -2,17 +2,23 @@
 
 A small computer (Raspberry Pi) processes the audio signals digitised by the USB audio interface and feeds them into a pre-trained Deep Convolutional Neural Network. The results are then displayed in real time in a browser page on any digital device (smartphone, iPod, tablet, laptop, PC, etc.).
 
-### 2. Who developed the Deep Convolutional Neural Network classification models used in BirdNET-Pi?
+### 2. Who developed the Deep Convolutional Neural Network models used in BirdNET-Pi?
 BirdNET (the neural network trained with several hundred thousands bird call recordings) was developed by Dr. Stefan Kahl (https://birdnet.cornell.edu/). The system is also available as a smartphone app. At the time of writing, there are two flavours available in BirdNET-Pi (experimental branch called „new_model“ --> https://github.com/mcguirepr89/BirdNET-Pi/discussions/699). For both of them, the source code and different models = classifiers are freely available: 
 
 _**BirdNET-Lite:**_
+
 •	One single model available with „global“ coverage of bird species, more than 6,000 bird species covered
+
 •	https://github.com/kahst/BirdNET-Lite
+
 •	On the github page there is a statement „This repository is deprecated“, because the repo is not maintained actively any more by the developer Stefan Kahl. However the MODEL is NOT „deprecated“, it´s pretty good and is one of the best bird classifiers available (see section: performance of models)
 
 _**BirdNET-Analyzer:**_
+
 •	Different models available, the largest and latest model v2.2 covers about 3,300 bird species
+
 •	https://github.com/kahst/BirdNET-Analyzer
+
 •	This repo is still actively maintained and the models are in active development. However, not every recently issued model is necessarily better than older models. Their performance has to be rigorously tested
 
 ### 3.	What are False Positives and what are False Negatives ? What is model sensitivity and model specificity ?
