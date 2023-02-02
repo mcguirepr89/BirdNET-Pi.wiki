@@ -3,7 +3,7 @@
 A small computer (Raspberry Pi) processes the audio signals digitised by the USB audio interface and feeds them into a pre-trained Deep Convolutional Neural Network. The results are then displayed in real time in a browser page on any digital device (smartphone, iPod, tablet, laptop, PC, etc.).
 
 ### 2. Who developed the Deep Convolutional Neural Network models used in BirdNET-Pi?
-BirdNET (the neural network trained with several hundred thousands bird call recordings) was developed by Dr. Stefan Kahl (https://birdnet.cornell.edu/). The system is also available as a smartphone app. At the time of writing, there are two flavours available in BirdNET-Pi (experimental branch called „new_model“ --> https://github.com/mcguirepr89/BirdNET-Pi/discussions/699). For both of them, the source code and different models = classifiers are freely available: 
+BirdNET (the neural network trained with several hundred thousands bird call recordings) was developed by Dr. Stefan Kahl [BirdNET](https://birdnet.cornell.edu/). The system is also available as a smartphone app. At the time of writing, there are two flavours available in BirdNET-Pi --> experimental branch called [„new_model“](https://github.com/mcguirepr89/BirdNET-Pi/discussions/699). For both of them, the source code and different models = classifiers are freely available: 
 
 _**BirdNET-Lite:**_
 
@@ -35,14 +35,14 @@ The "Confidence" of a "detection" indicates how high the probability is that the
 If I want my BirdNET-Pi to be very sensitive (i.e. to have a high sensitivity), I can set this to a higher value in the "Tools --> Settings --> Advanced settings" (a value of 1.0 to 1.25 is recommended, you can set it from 0.5 to 1.5). A higher sensitivity leads to fewer "false negatives", i.e. I miss fewer birds. At the same time, however, the proportion of "false positives" increases, i.e. birds that are incorrectly identified. This is equivalent to a decrease in specificity.
 Sensitivity and specificity are therefore inversely proportional and cannot both be optimised at the same time. It is a decision of the user to increase sensitivity and accept a lower specificity OR to decrease sensitivity and thereby achieve a higher specificity. 
 The sensitivity can be set with the parameter "Sigmoid sensitivity", the specificity with the parameter "Minimum Confidence". Another possibility to prevent False Positives is to adjust the „Species Occurence Frequency Threshold“ (only if you use the BirdNET-Analyzer model, see section below).
-The geographical coordinates of the location are very important for a reliable ID. Therefore, please always check and correct if necessary. A simple and quick calculator for the coordinates of a site can be found here: https://www.latlong.net/
+The geographical coordinates of the location are very important for a reliable ID. Therefore, please always check and correct if necessary. A simple and quick calculator for the coordinates of a site can be found [HERE](https://www.latlong.net/)
 
 
 ### 6.	How can models be compared objectively ?
 You need a test data set with hundreds of validated recordings of many species. You should have at least 20 recordings of every species in your model that have been validated by a human ear. Then you play this test data set to the model and look at the confidence scores that the model produces. Then you plot the ROC curves (which show the True Positive and False Positive Rate of the classifications for different confidence threshold values --> https://developers.google.com/machine-learning/crash-course/classification/roc-and-auc) for your data set and calculate the area under these curves (AUC-value). The larger the AUC, the better the model. 
 Unless you do this really laboreous comparison, you should not judge a models´ quality. Never use „number of detections“ or „the new model has more detections“, „the new model is more resilient against classifying police cars as Screech Owl“ as a measure of model performance.
-By the way, here is a paper comparing the two models „BirdNET-Lite“ and „BirdNET-Analyzer v2.1“ with each other. Beware that this comparison only holds for the few species used in the paper. 
-https://besjournals.onlinelibrary.wiley.com/doi/full/10.1111/2041-210X.14003
+By the way, [here](https://besjournals.onlinelibrary.wiley.com/doi/full/10.1111/2041-210X.14003) is a paper comparing the two models „BirdNET-Lite“ and „BirdNET-Analyzer v2.1“ with each other. Beware that this comparison only holds for the few species used in the paper. 
+
 Have a look at figure 1 of that paper. It shows that BirdNET-Analyzer performs better in some species. However, for a few species it performs worse than BirdNET-Lite. 
 
 ### 7.	Which BirdNET-model should I choose ?
