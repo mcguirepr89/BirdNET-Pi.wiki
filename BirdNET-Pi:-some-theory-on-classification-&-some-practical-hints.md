@@ -62,4 +62,4 @@ So, it is up to you to choose which model you would like to use. In both models,
 Sure. It all depends on your purpose and the goal you want to achieve. For example: for NocMig (the detection of nocturnally migrating birds) there are surely better models in development. However, these are often specifically developed for certain regions and do not work very well or do not work at all in other regions. 
 There are also approaches to take existing models and finetune / train them with locally produced recordings. This trains the model with specific features of the landscape / anthropogenic noise, the noise characteristics of the specific model of the recorder used etc. All these factors contribute to the models´ performance. It has been shown that this local finetuning can significantly improve the performance. However a model that has been finetuned for a specific region is expected to perform much worse in other regions, so it should only be used locally!
 
-Put together by Frank Dziock, DD4WH, all errors are mine.
+(c) Put together by Frank Dziock, DD4WH, all errors are mine.
