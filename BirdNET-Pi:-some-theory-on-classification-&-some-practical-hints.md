@@ -3,7 +3,7 @@
 A small computer (Raspberry Pi) processes the audio signals digitised by the USB audio interface and feeds them into a pre-trained Deep Convolutional Neural Network. The results are then displayed in real time in a browser page on any digital device (smartphone, iPod, tablet, laptop, PC, etc.).
 
 ### 2. Who developed the Deep Convolutional Neural Network models used in BirdNET-Pi?
-BirdNET (the neural network trained with several hundred thousands bird call recordings) was developed by Dr. Stefan Kahl [BirdNET](https://birdnet.cornell.edu/). The system is also available as a smartphone app. At the time of writing, there are two flavours available in BirdNET-Pi --> experimental branch called [„new_model“](https://github.com/mcguirepr89/BirdNET-Pi/discussions/699). For both of them, the source code and different models = classifiers are freely available: 
+BirdNET (the neural network trained with several hundred thousands bird call recordings) was developed by Dr. Stefan Kahl [BirdNET](https://birdnet.cornell.edu/). The system is also available as a smartphone app. At the time of writing, there are two different BirdNET models available in the BirdNET-Pi. For both of them, the source code and different models = classifiers are freely available: 
 
 _**BirdNET-Lite:**_
 
@@ -31,11 +31,12 @@ It is important to remember that the quality of the classifications depends on t
 Sensitivity and specificity of BirdNET-Pi can be chosen and adjusted by each user --> see next paragraph.
 
 ### 5.	How can I tune BirdNET-Pis´ parameters for my specific purpose ?
-The "Confidence" of a "detection" indicates how high the probability is that the respective determination is correct. In the "Advanced Settings" I can set the minimum value that a detection must have in order to be included in the database. The higher this value, the more reliable the determination. This corresponds to a higher specificity of the determination. However, the sensitivity decreases at the same time
+The "Confidence" of a "detection" indicates how high the probability is that the respective determination is correct. In the "Advanced Settings" I can set the minimum value that a detection must have in order to be included in the database. The higher this value, the more reliable the determination. This corresponds to a higher specificity of the determination. However, the sensitivity decreases at the same time.
+
 If I want my BirdNET-Pi to be very sensitive (i.e. to have a high sensitivity), I can set this to a higher value in the "Tools --> Settings --> Advanced settings" (a value of 1.0 to 1.25 is recommended, you can set it from 0.5 to 1.5). A higher sensitivity leads to fewer "false negatives", i.e. I miss fewer birds. At the same time, however, the proportion of "false positives" increases, i.e. birds that are incorrectly identified. This is equivalent to a decrease in specificity.
 Sensitivity and specificity are therefore inversely proportional and cannot both be optimised at the same time. It is a decision of the user to increase sensitivity and accept a lower specificity OR to decrease sensitivity and thereby achieve a higher specificity. 
 The sensitivity can be set with the parameter "Sigmoid sensitivity", the specificity with the parameter "Minimum Confidence". Another possibility to prevent False Positives is to adjust the „Species Occurence Frequency Threshold“ (only if you use the BirdNET-Analyzer model, see section below).
-The geographical coordinates of the location are very important for a reliable ID. Therefore, please always check and correct if necessary. A simple and quick calculator for the coordinates of a site can be found [HERE](https://www.latlong.net/)
+The geographical coordinates of the location are very important for a reliable ID. Therefore, please always check and correct if necessary. A simple and quick calculator for the coordinates of a site can be found [HERE](https://www.latlong.net/). Remember that 1 decimal place is enough for the model.
 
 
 ### 6.	How can models be compared objectively ?
