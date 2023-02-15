@@ -26,4 +26,4 @@ Before you get started you should have realistic expectations about how responsi
 That is it! When the system comes back up you will have a fully functioning (albeit a little slower) BirdNET-Pi.
 
 ### Notes
-While all of the features work, some things are not worth using, namely the Species Stats page and very large collections. Viewing "Recordings" > "By Species" > "House Sparrow" after 6 months of recording, for example, would be a strain. Viewing "Recordings" > "By Date" > date of interest > "House Sparrow", on the other hand, will be fine.
+While all of the features work, some things are not worth using, namely the Species Stats page.
