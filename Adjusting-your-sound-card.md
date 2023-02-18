@@ -6,7 +6,7 @@ This can be helpful when you want to find the best levels for your recordings an
 
 1. Open "Tools"
    ![image](https://user-images.githubusercontent.com/60325264/162584609-064ce191-18e8-4426-829e-cf860d7bcec1.png)
-1. "Web Terminal"
+1. "Web Terminal" (Use your Raspberry Pi credentials if you are prompted to login). 
    ![image](https://user-images.githubusercontent.com/60325264/162584630-18423990-7250-4d77-b46b-fa9d5f1878dc.png)
 1. Type `alsamixer -m` to enter the ALSA sound mixer in "mouse" mode to allow clicking
    ![image](https://user-images.githubusercontent.com/60325264/162584656-37cd83ac-3d9b-469e-8b04-cab328996536.png)
