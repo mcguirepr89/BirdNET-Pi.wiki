@@ -16,7 +16,7 @@ Before you get started you should have realistic expectations about how responsi
    ```
    sudo sed -i 's/CONF_SWAPSIZE=100/CONF_SWAPSIZE=2048/g' /etc/dphys-swapfile &&
    sudo sed -i 's/#CONF_MAXSWAP=2048/CONF_MAXSWAP=4096/g' /etc/dphys-swapfile &&
-   sudo -i sed '/^exit 0/i sudo iw wlan0 set power_save off' /etc/rc.local &&
+   sudo sed -i '/^exit 0/i sudo iw wlan0 set power_save off' /etc/rc.local &&
    sudo reboot
    ```
 1. When the system comes back up after the reboot, follow the standard [installation guide](https://github.com/mcguirepr89/BirdNET-Pi/wiki/Installation-Guide)
