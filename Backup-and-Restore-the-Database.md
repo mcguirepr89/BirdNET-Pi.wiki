@@ -14,6 +14,15 @@ To download the database to your laptop, PC, smartphone, or tablet:
 1. And finally, choose to download the database using the buttons to the right
 ![image](https://user-images.githubusercontent.com/60325264/162438895-356b64ae-201d-4610-ace0-1b51d708ab1c.png)
 
+Note: here are some other files and directories you may want to backup.
+```
+~/BirdNET-Pi/birdnet.conf
+~/BirdNET-Pi/apprise.txt
+~/BirdNET-Pi/scripts/birds.db
+~/BirdSongs/Extracted/By_Date
+~/BirdSongs/Extracted/Charts
+```
+
 # Restoring the database
 
 Unfortunately, there is a bug in the "File Manager" that does not properly upload files. The current solution is to either use the command line (Linux and macOS users) or WinSCP (Windows users).**Update: I found the bug and will have this fixed soon!**
