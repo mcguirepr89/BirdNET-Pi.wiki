@@ -48,6 +48,4 @@ scp /$HOME/Downloads/birds.db pi@birdnetpi.local:/home/pi/BirdNET-Pi/scripts/bir
 
 5. Click and drag or copy/paste birds.db from your PC's directory to your Pi side.
 
-![image](https://user-images.githubusercontent.com/81889558/231610562-029894d3-b165-4776-a38b-d316fae0a9d6.png)  
-
-![image](https://user-images.githubusercontent.com/81889558/231610773-cafc0ecb-aa6a-4325-9efc-d1b43836efc9.png)
+![image](https://user-images.githubusercontent.com/81889558/231610562-029894d3-b165-4776-a38b-d316fae0a9d6.png)![image](https://user-images.githubusercontent.com/81889558/231610773-cafc0ecb-aa6a-4325-9efc-d1b43836efc9.png)
