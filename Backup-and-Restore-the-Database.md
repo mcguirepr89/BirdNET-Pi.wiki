@@ -34,7 +34,20 @@ scp /$HOME/Downloads/birds.db pi@birdnetpi.local:/home/pi/BirdNET-Pi/scripts/bir
 ```
 
 ### Windows Users 
-(Sorry, no screenshots yet -- I don't have access to a Windows machine. If you do, and are willing to provide screenshots, please let me know and I will be grateful to add them here for other users.
-- Download [WinSCP](https://winscp.net).
-- Connect to the BirdNET-Pi
-- Move the backed-up `birds.db` file so that it replaces the `birds.db` file on the BirdNET-Pi in `/home/pi/BirdNET-Pi/scripts/birds.db`. 
+1. WinSCP will open with a login prompt. Enter the hostname of your pi, its username and password. and click Login.  
+![Screenshot 2023-04-11 111747](https://user-images.githubusercontent.com/81889558/231604507-93980026-5127-4c68-80ae-f7d7872f0828.png)
+
+2. If it's your first time connecting to the host it'll present a warning. Click yes.  
+![Screenshot 2023-04-11 111829](https://user-images.githubusercontent.com/81889558/231605199-e1044410-b5a5-4e78-ac6e-c3c1753ef149.png)
+
+3. The left side is your PC's directory and the right is your Pi's. On the Pi side, open the BirdNET-Pi directory  
+![Screenshot 2023-04-11 111918](https://user-images.githubusercontent.com/81889558/231605952-6aef76fc-4888-4c87-831e-dc80276b8c60.png)
+
+4. Open the scripts directory and find birds.db   
+![Screenshot 2023-04-11 112039](https://user-images.githubusercontent.com/81889558/231606074-614616c9-6d74-4ba5-aa80-57f1443cfee3.png)
+
+5. Click and drag or copy/paste birds.db from your PC's directory to your Pi side.
+
+![image](https://user-images.githubusercontent.com/81889558/231610562-029894d3-b165-4776-a38b-d316fae0a9d6.png)  
+
+![image](https://user-images.githubusercontent.com/81889558/231610773-cafc0ecb-aa6a-4325-9efc-d1b43836efc9.png)
