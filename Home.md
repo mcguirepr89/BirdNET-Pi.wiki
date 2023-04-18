@@ -24,18 +24,18 @@ Definitely [check out the project](https://birdnet.cornell.edu)!
 >BirdNET-Pi aims to integrate BirdNET analysis, field data collection (audio recording), birdsong audio selection extraction (picking out the goodies), and web-service of the data (showing off the goodies) into one easy-to-install, easy-to-configure, easy-to-share Linux-based system.
 
 ## Features
-* 24/7 recording and BirdNET-Lite analysis
-* [BirdWeather](https://app.birdweather.com) integration (you will need to be issued a BirdWeather ID -- for now, request that from [@timsterc here](https://github.com/mcguirepr89/BirdNET-Pi/discussions/82))
-* [Caddy](https://caddyserver.com) web interface access to all data and logs
+* **24/7 recording and automatic identification** of bird songs, chirps, and peeps using BirdNET machine learning
+* **Automatic extraction and cataloguing** of bird sounds
+* **Tools to visualize your recorded bird data** and analyze trends
+* **Live audio stream and spectrogram**
+* **Automatic disk space management** that periodically purges old audio files to manage disk space
+* [BirdWeather](https://app.birdweather.com) integration -- you can request a BirdWeather ID from BirdNET-Pi's "Tools" > "Settings" page
+* Web interface access to all data and logs provided by [Caddy](https://caddyserver.com)
 * [GoTTY](https://github.com/yudai/gotty) Web Terminal
 * [Tiny File Manager](https://tinyfilemanager.github.io/)
 * FTP server included
-* Automatic extraction of detected data (creating audio clips of detected bird sounds)
-* Automatic disk space management, where old audio files are periodically purged
-* Spectrograms available for all extractions
-* SQLite integration
-* [IceCast2](https://icecast.org/) Live audio stream
-* [Adminer database maintenance](https://www.adminer.org/)
-* Integrated [phpSysInfo](https://github.com/phpsysinfo/phpsysinfo)
-* [Apprise Notifications](https://github.com/caronc/apprise) supporting 70+ different notification platforms
+* SQLite3 Database
+* [Adminer](https://www.adminer.org/) database maintenance
+* [phpSysInfo](https://github.com/phpsysinfo/phpsysinfo)
+* [Apprise Notifications](https://github.com/caronc/apprise) supporting 70+ notification platforms
 * Localization supported
