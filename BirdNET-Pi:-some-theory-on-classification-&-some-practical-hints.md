@@ -13,9 +13,9 @@ _**BirdNET-Lite:**_
 
 _**BirdNET-Analyzer:**_
 
-* Different models available, the largest and latest model v2.2 covers about 3,300 bird species
+* Different models available, the largest and latest model v2.4 covers about 6,000 bird species
 * https://github.com/kahst/BirdNET-Analyzer
-* This repo is still actively maintained and the models are in active development. However, not every recently issued model is necessarily better than older models. Their performance has to be rigorously tested
+* This repo is actively maintained and the models are in active development. However, not every recently issued model is necessarily better than older models. Their performance has to be rigorously tested
 
 ### 3.	What are False Positives and what are False Negatives ? What is model sensitivity and model specificity ?
 * **False Positive**: The model says the bird is there, but it is not present in the recording
