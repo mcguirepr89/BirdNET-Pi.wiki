@@ -1,3 +1,5 @@
+# Please note that this fork is deprecated and has been archived. Please use the [Nachtzuster fork](https://github.com/Nachtzuster/BirdNET-Pi?tab=readme-ov-file#installation) instead.
+
 1. Open the Raspberry Pi Imager and click "CHOOSE OS" to select the operating system BirdNET-Pi will use<br>
    <img src="https://raw.githubusercontent.com/mcguirepr89/BirdNET-Pi-assets/main/1.png" /><br>
 1. Click "**Raspberry Pi OS (other)** Other Raspberry Pi OS based images"<br> 
@@ -53,7 +55,11 @@
 1. Copy and paste the command below into the terminal and press "Enter"<br>
    Note: Ctrl+Shift+V will often paste in Terminals -- in PuTTY, right-click to paste<br>
    ```
-   curl -s https://raw.githubusercontent.com/mcguirepr89/BirdNET-Pi/main/newinstaller.sh | bash
+   c̶u̶r̶l̶ -̶s̶ h̶t̶t̶p̶s̶:̶//r̶a̶w̶.g̶i̶t̶h̶u̶b̶u̶s̶e̶r̶c̶o̶n̶t̶e̶n̶t̶.c̶o̶m̶/m̶c̶g̶u̶i̶r̶e̶p̶r̶8̶9̶/B̶i̶r̶d̶N̶E̶T̶-̶P̶i̶/m̶a̶i̶n̶/n̶e̶w̶i̶n̶s̶t̶a̶l̶l̶e̶r̶.s̶h̶ | b̶a̶s̶h̶
+   ```
+   NEW INSTALLATION COMMAND:
+   ```
+   curl -s https://raw.githubusercontent.com/Nachtzuster/BirdNET-Pi/main/newinstaller.sh | bash
    ```
    <img src="https://raw.githubusercontent.com/mcguirepr89/BirdNET-Pi-assets/main/23.png" /><br>
 1. Then, the installation will run and may take a little while, so just be patient.<br>
